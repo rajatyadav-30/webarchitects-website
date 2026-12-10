@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sanjeevani Hospital · Multispeciality Care</title>
+<meta name="description" content="Sanjeevani Multispeciality Hospital: 24x7 emergency, 12 departments, cashless insurance with partner insurers, online appointments, patient portal and health packages.">
+<link rel="stylesheet" href="../assets/css/fonts-hospital.css?v=12">
+<link rel="stylesheet" href="../assets/css/hospital.css?v=12">
+<link rel="stylesheet" href="../assets/css/consent.css?v=12">
+</head>
+<body>
+<div class="demo-bar">Demo website with sample content · Designed and built by <a href="../index.html">WebArchitects</a></div>
+<div class="emer"><div class="wrap"><span>🚑 24x7 Emergency and ambulance: <a href="tel:108">108</a> · Hospital: <a href="tel:+918127680316">+91 81276 80316</a></span><span><span class="dot"></span>Emergency open now</span></div></div>
+<nav id="nav"><div class="wrap">
+  <a class="logo" href="#home"><i>+</i>Sanjeevani</a>
+  <ul class="links" id="links">
+    <li><a href="#home">Home</a></li><li><a href="#departments">Departments</a></li><li><a href="#doctors">Doctors</a></li><li><a href="#packages">Health checkups</a></li><li><a href="#insurance">Insurance</a></li><li><a href="#portal">Patient login</a></li><li><a href="#admin">Hospital dashboard</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="btn solid sm" href="#book">Book appointment</a>
+  <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+</div></nav>
+
+<main>
+<section data-view="home" data-title="Sanjeevani Hospital · Multispeciality Care">
+  <div class="band" style="padding-top:clamp(28px,4vw,56px);background:radial-gradient(ellipse 45% 60% at 75% 50%,#dff5f0,transparent 100%)"><div class="wrap hero">
+    <div>
+      <span class="hi">आपका स्वास्थ्य, हमारी ज़िम्मेदारी</span>
+      <span class="pill">NABH-standard multispeciality hospital</span>
+      <h1>Care that feels like <span class="hl">family.</span></h1>
+      <p class="lead">12 specialities, 150 beds, a 24x7 emergency and cashless treatment with partner insurers and government schemes. Book an OPD visit in under a minute.</p>
+      <div class="acts"><a class="btn solid" href="#book">Book appointment</a><a class="btn" href="#doctors">Find a doctor</a><a class="btn red" href="tel:108">Emergency 108</a></div>
+    </div>
+    <div class="scene" id="scene"><img alt="Hospital reception" data-u="1519494026892-80bbd2d6fd0d" data-w="1000" id="simg">
+      <div class="glass g1"><span>Beds available now</span><b id="gbeds">23</b></div>
+      <div class="glass g2"><span>Today's OPD doctors</span><b>38</b></div>
+      <div class="glass g3"><span><span class="dot"></span>Average ER wait</span><b>9 min</b></div>
+    </div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap stats"><div class="stat"><b>150</b><span class="mute">Beds incl. 24 ICU</span></div><div class="stat"><b>60+</b><span class="mute">Specialist doctors</span></div><div class="stat"><b>24x7</b><span class="mute">Emergency, lab and pharmacy</span></div><div class="stat"><b>30+</b><span class="mute">Cashless insurers and TPAs</span></div></div></div>
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <div class="head"><div><span class="pill">Specialities</span><h2>Expert care under <span class="hl">one roof</span></h2></div><a class="btn" href="#departments">All departments</a></div>
+    <div class="deps" id="hdeps"></div>
+  </div></div>
+  <div class="band" style="background:var(--soft)"><div class="wrap">
+    <div class="head"><div><span class="pill">Our doctors</span><h2>Meet the <span class="hl">specialists</span></h2></div><a class="btn" href="#doctors">All doctors</a></div>
+    <div class="docs" id="hdocs"></div>
+  </div></div>
+  <div class="band"><div class="wrap split">
+    <img alt="Doctor explaining a scan to a patient" data-u="1758691463000-08b98131daf3" data-w="1000" class="tilt">
+    <div><span class="pill">Cashless treatment</span><h2>Insurance? We handle <span class="hl">the paperwork</span></h2><p class="mute" style="margin-top:12px">Our TPA desk works with government health schemes and partner insurers. Share your card and we take care of pre-authorisation.</p><a class="btn solid" href="#insurance" style="margin-top:8px">Check your insurer</a></div>
+  </div></div>
+</section>
+
+<section data-view="departments" data-title="Departments · Sanjeevani Hospital">
+  <div class="phead"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Departments</div><h1 style="font-size:clamp(36px,4.6vw,58px)">Departments and <span class="hl">specialities</span></h1></div></div>
+  <div class="band" style="padding-top:20px"><div class="wrap"><div class="deps" id="deps"></div></div></div>
+</section>
+
+<section data-view="dept" data-title="Department · Sanjeevani Hospital">
+  <div class="band" style="padding-top:26px"><div class="wrap" id="deptw"></div></div>
+</section>
+
+<section data-view="doctors" data-title="Find a doctor · Sanjeevani Hospital">
+  <div class="phead"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Doctors</div><h1 style="font-size:clamp(36px,4.6vw,58px)">Find a <span class="hl">doctor</span></h1></div></div>
+  <div class="band" style="padding-top:20px"><div class="wrap">
+    <div class="two" style="margin-bottom:14px"><input type="search" id="dq" placeholder="Search by name or speciality" aria-label="Search doctors"><select id="dlang" aria-label="Language"><option value="">Any language</option><option>Hindi</option><option>English</option><option>Marathi</option><option>Tamil</option><option>Punjabi</option><option>Bengali</option></select></div>
+    <div class="chips" id="dchips"></div>
+    <div class="docs" id="docs"></div>
+  </div></div>
+</section>
+
+<section data-view="doctor" data-title="Doctor · Sanjeevani Hospital">
+  <div class="band" style="padding-top:26px"><div class="wrap" id="docw"></div></div>
+</section>
+
+<section data-view="book" data-title="Book appointment · Sanjeevani Hospital">
+  <div class="phead"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Book appointment</div><h1 style="font-size:clamp(36px,4.6vw,58px)">Book an <span class="hl">OPD visit</span></h1></div></div>
+  <div class="band" style="padding-top:20px"><div class="wrap"><div class="box" id="bookw"></div></div></div>
+</section>
+
+<section data-view="packages" data-title="Health checkups · Sanjeevani Hospital">
+  <div class="phead"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Health checkups</div><h1 style="font-size:clamp(36px,4.6vw,58px)">Preventive <span class="hl">health checkups</span></h1><p class="mute">Reports on WhatsApp within 24 hours. Home sample collection available.</p></div></div>
+  <div class="band" style="padding-top:20px"><div class="wrap"><div class="pk" id="pkgs"></div></div></div>
+</section>
+
+<section data-view="insurance" data-title="Insurance · Sanjeevani Hospital">
+  <div class="phead"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Insurance</div><h1 style="font-size:clamp(36px,4.6vw,58px)">Cashless <span class="hl">insurance</span></h1></div></div>
+  <div class="band" style="padding-top:20px"><div class="wrap">
+    <div class="split" style="align-items:start">
+      <div><h3 style="margin-bottom:12px">Accepted schemes and insurers</h3><input type="search" id="iq" placeholder="Search your insurer" aria-label="Search insurer" style="margin-bottom:12px"><div class="ins" id="ins"></div><p class="mute" id="inr" style="margin-top:12px"></p></div>
+      <div class="box"><h3>How cashless works</h3><ol class="mute" style="padding-left:20px"><li>Show your insurance card and ID at the TPA desk.</li><li>We send the pre-authorisation request to your insurer.</li><li>Approval usually comes in 2 to 6 hours for planned admissions.</li><li>At discharge, you pay only non-covered items.</li></ol><a class="btn solid" href="#contact">Talk to the TPA desk</a></div>
+    </div>
+  </div></div>
+</section>
+
+<section data-view="portal" data-title="Patient login · Sanjeevani Hospital">
+  <div class="phead"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Patient login</div><h1 style="font-size:clamp(36px,4.6vw,58px)">Patient <span class="hl">portal</span></h1><p class="mute">See appointments, lab reports, prescriptions and bills.</p></div></div>
+  <div class="band" style="padding-top:20px"><div class="wrap" id="portw"></div></div>
+</section>
+
+<section data-view="admin" data-title="Hospital dashboard · Sanjeevani Hospital">
+  <div class="phead"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Hospital dashboard</div><h1 style="font-size:clamp(36px,4.6vw,58px)">Hospital management <span class="hl">dashboard</span></h1><p class="mute">What the admin team sees. Click a bed, call the next OPD patient or reorder medicines. Sample data.</p></div></div>
+  <div class="band" style="padding-top:20px"><div class="wrap"><div class="dash">
+    <div class="kpis" id="akpi"></div>
+    <div class="dgrid">
+      <div class="card"><h4>Bed map · General ward and ICU (click a bed)</h4><div class="beds" id="beds"></div><div class="legend"><span><i style="background:#f87171"></i>Occupied</span><span><i style="background:#6be3b0"></i>Free</span><span><i style="background:#fcd34d"></i>Cleaning</span></div><p id="bedinfo" style="margin:10px 0 0;font-size:14px;color:#cfe5e2"></p></div>
+      <div class="card"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px"><h4 style="margin:0">OPD queue · Dr. Mehta</h4><button class="btn sm" type="button" id="callnext">Call next</button></div><div id="queue"></div></div>
+      <div class="card"><h4>Revenue this week (₹ lakh)</h4><div class="bars" id="rev"></div><div style="display:flex;justify-content:space-between;font-size:12px;color:#9cc2be;margin-top:6px"><span>Mon</span><span>Sun</span></div></div>
+      <div class="card"><h4>Pharmacy · low stock</h4><div id="lows"></div></div>
+    </div>
+  </div></div></div>
+</section>
+
+<section data-view="contact" data-title="Contact · Sanjeevani Hospital">
+  <div class="phead"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Contact</div><h1 style="font-size:clamp(36px,4.6vw,58px)">Contact and <span class="hl">directions</span></h1></div></div>
+  <div class="band" style="padding-top:20px"><div class="wrap split" style="align-items:start">
+    <div>
+      <div class="box" style="margin-bottom:16px"><h3>Important numbers</h3><div class="sumrow"><span>Emergency and ambulance</span><span><a href="tel:108">108</a></span></div><div class="sumrow"><span>Hospital reception</span><span><a href="tel:+918127680316">+91 81276 80316</a></span></div><div class="sumrow"><span>Appointments (WhatsApp)</span><span><a href="https://wa.me/918127680316" target="_blank" rel="noopener">Chat</a></span></div><div class="sumrow"><span>TPA and insurance desk</span><span>Ext. 204</span></div><div class="sumrow"><span>Visiting hours</span><span>11:00 to 13:00, 17:00 to 19:00</span></div></div>
+      <p><b>Plot 7, Sector 12, Ring Road</b> (sample address)<br><span class="mute">Parking for 200 cars · Wheelchairs at Gate 1</span></p>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=hospital" target="_blank" rel="noopener">Open in Google Maps</a>
+    </div>
+    <form class="box" id="cform" novalidate><h3 style="margin-bottom:12px">Send us a query</h3><div class="two"><div class="f"><label class="l" for="cn">Name</label><input id="cn"></div><div class="f"><label class="l" for="cp">Phone</label><input id="cp" type="tel"></div></div><div class="f"><label class="l" for="ct">Topic</label><select id="ct"><option>Appointment</option><option>Insurance and billing</option><option>Medical records</option><option>Feedback</option></select></div><div class="f"><label class="l" for="cm">Message</label><textarea id="cm" rows="3"></textarea></div><p class="err" hidden></p><button class="btn solid" type="submit">Send</button><div id="cok"></div></form>
+  </div></div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div><a class="logo" href="#home" style="color:#fff"><i>+</i>Sanjeevani</a><p style="margin-top:12px">Multispeciality hospital with 24x7 emergency, ICU, lab and pharmacy.</p></div>
+    <div><h4>Patients</h4><ul><li><a href="#book">Book appointment</a></li><li><a href="#doctors">Find a doctor</a></li><li><a href="#portal">Patient login</a></li><li><a href="#packages">Health checkups</a></li></ul></div>
+    <div><h4>Hospital</h4><ul><li><a href="#departments">Departments</a></li><li><a href="#insurance">Insurance</a></li><li><a href="#admin">Dashboard</a></li><li><a href="#contact">Contact</a></li></ul></div>
+    <div><h4>Emergency</h4><ul><li><a href="tel:108">Ambulance 108</a></li><li><a href="tel:+918127680316">+91 81276 80316</a></li><li><a href="https://wa.me/918127680316" target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
+  </div>
+  <div class="fbot"><span>© Sanjeevani Hospital · Demo website, all names, doctors and figures are samples · Photos: Unsplash</span><span>Website by <a href="../index.html" style="color:#fff">WebArchitects</a></span></div>
+</div></footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true"><div class="box" id="mbody"></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="../assets/js/hospital.js?v=12"></script>
+<script src="../assets/js/consent.js?v=12"></script>
+</body>
+</html>

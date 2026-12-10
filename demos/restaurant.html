@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saffron Table · Indian Restaurant</title>
+<meta name="description" content="Saffron Table serves North and South Indian food: dal makhani, biryani, tandoori, dosa and Indian sweets. Order online, book a table or plan catering.">
+<link rel="stylesheet" href="../assets/css/fonts-restaurant.css?v=12">
+<link rel="stylesheet" href="../assets/css/restaurant.css?v=12">
+<link rel="stylesheet" href="../assets/css/consent.css?v=12">
+</head>
+<body>
+<div class="demo-bar">Demo website with sample content · Designed and built by <a href="../index.html">WebArchitects</a></div>
+<nav id="nav"><div class="wrap">
+  <a class="logo" href="#home"><i></i>Saffron Table</a>
+  <ul class="links" id="links">
+    <li><a href="#home">Home</a></li><li><a href="#menu">Menu</a></li><li><a href="#order">Order online</a></li><li><a href="#reserve">Reservations</a></li><li><a href="#catering">Catering</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="cartb" href="#order" aria-label="Your order">🛒<b id="cc">0</b></a>
+  <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+</div></nav>
+
+<main>
+<!-- HOME -->
+<section data-view="home" data-title="Saffron Table · Indian Restaurant">
+  <div class="band paisley" style="padding-top:clamp(30px,4vw,60px)"><div class="wrap hero">
+    <div>
+      <span class="hi">स्वाद जो याद रहे</span>
+      <span class="eye">North and South Indian kitchen · Since 2009</span>
+      <h1>Slow-cooked <span class="hl">flavours</span>, served warm.</h1>
+      <p class="lead">Dal simmered overnight, breads straight from the tandoor, crisp dosas and biryani sealed with dough. Dine in, take away or get it delivered hot.</p>
+      <div class="acts"><a class="btn solid" href="#order">Order online</a><a class="btn" href="#reserve">Book a table</a></div>
+    </div>
+    <div class="plate3d" id="plate3d">
+      <div class="plate" id="plate"><div class="dish"><img alt="Biryani served on a plate" data-u="1589302168068-964664d93dc0" data-w="900"></div></div>
+      <div class="chip3d c1"><img alt="Golden samosas" data-u="1601050690597-df0568f70950" data-w="400"></div>
+      <div class="chip3d c2"><img alt="Butter chicken" data-u="1585937421612-70a008356fbe" data-w="400"></div>
+      <div class="chip3d c3"><img alt="Indian spices" data-u="1784501025488-001592b6ee31" data-w="300"></div>
+      <div class="badge">Free delivery<br>above ₹499</div>
+    </div>
+  </div></div>
+  <div class="info"><div><b>12:00 to 23:00</b><span>Open all 7 days</span></div><div><b>Pure veg kitchen</b><span>Separate from non-veg</span></div><div><b>45 min delivery</b><span>Within 6 km</span></div><div><b>Private dining</b><span>Up to 40 guests</span></div></div>
+  <div class="band"><div class="wrap">
+    <div class="head"><div><span class="eye">Signature dishes</span><h2>Our guests' <span class="hl">favourites</span></h2></div><a class="btn" href="#menu">Full menu</a></div>
+    <div class="cards" id="sig"></div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap split">
+    <img alt="Inside Saffron Table" data-u="1517248135467-4c7edcad34c4" data-w="1000" class="tilt">
+    <div><span class="eye">Our story</span><h2>A family kitchen that <span class="hl">grew up</span></h2><p class="mute" style="margin-top:14px">What started as a 12-seat dhaba on the highway is now a home for families, office lunches and long weekend dinners. The recipes have not changed.</p><a class="btn" href="#about" style="margin-top:10px">Read our story</a></div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap offer">
+    <div class="t"><span class="eye" style="color:#ffd27a">This week</span><h2>10% off your first online order</h2><div class="code">SAFFRON10</div><br><a class="btn solid" href="#order">Order now</a></div>
+    <img alt="An Indian thali spread" data-u="1728910156510-77488f19b152" data-w="900">
+  </div></div>
+</section>
+
+<!-- MENU -->
+<section data-view="menu" data-title="Menu · Saffron Table">
+  <div class="phead paisley"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Menu</div><span class="hi">व्यंजन सूची</span><h1 style="font-size:clamp(40px,5vw,68px)">Our <span class="hl">menu</span></h1><p class="mute">Tap Add to put dishes in your order. 5% GST is added at checkout.</p></div></div>
+  <div class="band" style="padding-top:30px"><div class="wrap">
+    <div class="mbar"><input type="search" id="msearch" placeholder="Search dishes, e.g. paneer, dosa" aria-label="Search dishes"><label class="vegf"><input type="checkbox" id="vegonly"> Veg only</label></div>
+    <div class="tabs" role="tablist" id="mtabs"></div>
+    <div class="mlist" id="mlist"></div>
+  </div></div>
+</section>
+
+<!-- ORDER -->
+<section data-view="order" data-title="Your order · Saffron Table">
+  <div class="phead paisley"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / <a href="#menu">Menu</a> / Order</div><h1 style="font-size:clamp(40px,5vw,68px)">Your <span class="hl">order</span></h1></div></div>
+  <div class="band" style="padding-top:30px"><div class="wrap" id="orderwrap"></div></div>
+</section>
+
+<!-- RESERVE -->
+<section data-view="reserve" data-title="Book a table · Saffron Table">
+  <div class="phead paisley"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Reservations</div><h1 style="font-size:clamp(40px,5vw,68px)">Book a <span class="hl">table</span></h1><p class="mute">Pick a date and a free time slot. Greyed slots are already full.</p></div></div>
+  <div class="band" style="padding-top:30px"><div class="wrap split" style="align-items:start">
+    <form class="box" id="rform" novalidate>
+      <div class="two"><div class="f"><label for="rd">Date</label><input type="date" id="rd"></div><div class="f"><label>Guests</label><div class="guests"><button type="button" id="gm" aria-label="Fewer guests">−</button><output id="gn">2</output><button type="button" id="gp" aria-label="More guests">+</button></div></div></div>
+      <label style="display:block;margin-bottom:8px">Time</label><div class="slots" id="slots"></div>
+      <div class="two"><div class="f"><label for="rn">Name</label><input id="rn" autocomplete="name"></div><div class="f"><label for="rp">Phone</label><input id="rp" type="tel" autocomplete="tel"></div></div>
+      <div class="f"><label for="ro">Occasion</label><select id="ro"><option>Just dinner</option><option>Birthday</option><option>Anniversary</option><option>Business meal</option><option>Family get-together</option></select></div>
+      <div class="f"><label for="rs">Special requests</label><textarea id="rs" rows="2" placeholder="High chair, window seat, Jain food..."></textarea></div>
+      <p class="err" id="rerr" hidden></p>
+      <button class="btn solid" type="submit">Confirm booking</button>
+      <div id="rok"></div>
+    </form>
+    <div><img alt="Dining room" data-u="1551632436-cbf8dd35adfa" data-w="900" style="border-radius:24px;aspect-ratio:4/5;object-fit:cover;width:100%"><p class="mute" style="margin-top:14px">Tables are held for 15 minutes. For groups above 12, see <a href="#catering" style="color:var(--saf)">private dining and catering</a>.</p></div>
+  </div></div>
+</section>
+
+<!-- CATERING -->
+<section data-view="catering" data-title="Catering · Saffron Table">
+  <div class="phead paisley"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Catering</div><h1 style="font-size:clamp(40px,5vw,68px)">Catering and <span class="hl">events</span></h1><p class="mute">Weddings, pujas, office parties and house functions. Our team cooks, serves and cleans up.</p></div></div>
+  <div class="band" style="padding-top:30px"><div class="wrap">
+    <div class="packs">
+      <div class="pk"><h3>House party</h3><div class="pr">₹450<span class="mute" style="font-size:15px"> / plate</span></div><ul><li>2 starters, 3 mains</li><li>Breads, rice, raita</li><li>1 dessert</li><li>From 20 guests</li></ul><button class="btn" type="button" data-pk="House party">Enquire</button></div>
+      <div class="pk hot"><h3>Wedding and functions</h3><div class="pr">₹750<span class="mute" style="font-size:15px"> / plate</span></div><ul><li>Live chaat and tandoor counters</li><li>4 starters, 5 mains</li><li>Biryani and 2 desserts</li><li>Service staff included</li></ul><button class="btn solid" type="button" data-pk="Wedding and functions">Enquire</button></div>
+      <div class="pk"><h3>Office lunch</h3><div class="pr">₹280<span class="mute" style="font-size:15px"> / box</span></div><ul><li>Dal, sabzi, paneer or chicken</li><li>Rice, 2 rotis, salad</li><li>Sweet of the day</li><li>From 15 boxes</li></ul><button class="btn" type="button" data-pk="Office lunch">Enquire</button></div>
+    </div>
+    <form class="box" id="cform" novalidate style="margin-top:24px">
+      <h3 style="margin-bottom:14px">Tell us about your event</h3>
+      <div class="two"><div class="f"><label for="cpk">Package</label><select id="cpk"><option>House party</option><option>Wedding and functions</option><option>Office lunch</option></select></div><div class="f"><label for="cg">Guests</label><input id="cg" type="number" min="10" value="50"></div></div>
+      <div class="two"><div class="f"><label for="cn">Name</label><input id="cn"></div><div class="f"><label for="cph">Phone</label><input id="cph" type="tel"></div></div>
+      <p class="mute" id="cest" style="font-weight:700"></p>
+      <p class="err" id="cerr" hidden></p>
+      <button class="btn solid" type="submit">Send enquiry</button><div id="cok"></div>
+    </form>
+  </div></div>
+</section>
+
+<!-- GALLERY -->
+<section data-view="gallery" data-title="Gallery · Saffron Table">
+  <div class="phead paisley"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Gallery</div><h1 style="font-size:clamp(40px,5vw,68px)">From our <span class="hl">kitchen</span></h1><p class="mute">Tap any photo to open it larger.</p></div></div>
+  <div class="band" style="padding-top:30px"><div class="wrap"><div class="gal" id="gal"></div></div></div>
+</section>
+
+<!-- ABOUT -->
+<section data-view="about" data-title="About · Saffron Table">
+  <div class="phead paisley"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / About</div><span class="hi">हमारी कहानी</span><h1 style="font-size:clamp(40px,5vw,68px)">Our <span class="hl">story</span></h1></div></div>
+  <div class="band" style="padding-top:30px"><div class="wrap split">
+    <div><h2>Three generations, <span class="hl">one tandoor</span></h2><p class="mute" style="margin-top:14px">Our grandfather fed truck drivers on the highway with dal, roti and a lot of love. Today the family still runs the kitchen, the dal still cooks overnight, and the spices are still ground every morning.</p><p class="mute">Our head chef leads a team of 14 cooks from Punjab, Lucknow and Chennai, so you get honest North and South Indian food under one roof.</p></div>
+    <img alt="Chef cooking in the kitchen" data-u="1697898109582-40f15c65f174" data-w="900" class="tilt">
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <div class="vals"><div class="val"><h3>Fresh every day</h3><p class="mute" style="margin-top:8px">Vegetables from the mandi at 6 am, spices ground in-house.</p></div><div class="val"><h3>Separate veg kitchen</h3><p class="mute" style="margin-top:8px">Pure veg and Jain dishes cooked apart, with their own utensils.</p></div><div class="val"><h3>No colours, no shortcuts</h3><p class="mute" style="margin-top:8px">The red comes from Kashmiri chilli, not a bottle.</p></div></div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap split" style="align-items:start">
+    <div><span class="eye">Milestones</span><h2>How we <span class="hl">grew</span></h2></div>
+    <div class="tl"><div><b>1978</b><p class="mute">Highway dhaba opens with 12 seats.</p></div><div><b>2009</b><p class="mute">Saffron Table opens in the city.</p></div><div><b>2016</b><p class="mute">South Indian kitchen added.</p></div><div><b>2024</b><p class="mute">Catering for weddings and offices.</p></div></div>
+  </div></div>
+</section>
+
+<!-- CONTACT -->
+<section data-view="contact" data-title="Contact · Saffron Table">
+  <div class="phead paisley"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Contact</div><h1 style="font-size:clamp(40px,5vw,68px)">Visit <span class="hl">us</span></h1></div></div>
+  <div class="band" style="padding-top:30px"><div class="wrap split" style="align-items:start">
+    <div>
+      <div class="map"><img alt="Restaurant street view" data-u="1583354608715-177553a4035e" data-w="900"><span class="pin">📍</span><a class="btn solid sm" href="https://www.google.com/maps/search/?api=1&query=restaurant" target="_blank" rel="noopener">Open in Google Maps</a></div>
+      <p style="margin-top:16px"><b>Plot 21, Food Street, City Centre</b> (sample address)<br><span class="mute">Parking available · Wheelchair accessible</span></p>
+      <div class="acts"><a class="btn sm" href="tel:+918127680316">Call +91 81276 80316</a><a class="btn sm" href="https://wa.me/918127680316" target="_blank" rel="noopener">WhatsApp us</a></div>
+    </div>
+    <div class="box">
+      <h3 style="margin-bottom:10px">Opening hours</h3>
+      <table class="hours" id="hours"></table>
+      <h3 style="margin:24px 0 12px">Send a message</h3>
+      <form id="mform" novalidate><div class="two"><div class="f"><label for="mn">Name</label><input id="mn"></div><div class="f"><label for="me">Phone or email</label><input id="me"></div></div><div class="f"><label for="mm">Message</label><textarea id="mm" rows="3"></textarea></div><p class="err" id="merr" hidden></p><button class="btn solid" type="submit">Send</button><div id="mok"></div></form>
+    </div>
+  </div></div>
+</section>
+</main>
+
+<a class="btn solid floatcart" id="floatcart" href="#order">View order · <span id="fct">₹0</span></a>
+
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div><a class="logo" href="#home"><i></i>Saffron Table</a><p class="mute" style="margin-top:12px">North and South Indian kitchen. Dine in, take away, delivery and catering.</p><div class="soc"><a href="#" data-toast="Instagram page opens here on the real site" aria-label="Instagram">IG</a><a href="#" data-toast="Facebook page opens here on the real site" aria-label="Facebook">f</a><a href="https://wa.me/918127680316" target="_blank" rel="noopener" aria-label="WhatsApp">WA</a></div></div>
+    <div><h4>Explore</h4><ul><li><a href="#menu">Menu</a></li><li><a href="#order">Order online</a></li><li><a href="#reserve">Reservations</a></li><li><a href="#gallery">Gallery</a></li></ul></div>
+    <div><h4>Restaurant</h4><ul><li><a href="#about">Our story</a></li><li><a href="#catering">Catering</a></li><li><a href="#contact">Contact</a></li><li><a href="#contact">Hours</a></li></ul></div>
+    <div><h4>Offers in your inbox</h4><form class="nl" id="nl" novalidate><input type="email" id="nle" placeholder="Email address" aria-label="Email address"><button class="btn solid sm" type="submit">Join</button></form><p class="mute" style="font-size:13px;margin-top:8px">One email a month. No spam.</p></div>
+  </div>
+  <div class="fbot"><span>© Saffron Table · Demo website, names, prices and reviews are samples · Photos: Unsplash</span><span>Website by <a href="../index.html">WebArchitects</a></span></div>
+</div></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="x" id="lbx" aria-label="Close">✕</button><button class="pv" id="lbp" aria-label="Previous">‹</button><img id="lbi" alt=""><button class="nx" id="lbn" aria-label="Next">›</button><p id="lbc"></p></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="../assets/js/restaurant.js?v=12"></script>
+<script src="../assets/js/consent.js?v=12"></script>
+</body>
+</html>

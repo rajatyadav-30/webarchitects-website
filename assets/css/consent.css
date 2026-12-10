@@ -1,0 +1,18 @@
+/* privacy choices banner and form consent box; works on every page and demo */
+.wac{position:fixed;left:50%;bottom:16px;translate:-50% 0;z-index:200;width:min(720px,calc(100% - 24px));box-sizing:border-box;
+ display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;padding:16px 18px;border-radius:16px;
+ background:#1d0c12;color:#f5e9d6;border:1px solid rgba(201,162,74,.45);box-shadow:0 18px 50px -12px rgba(0,0,0,.6);
+ font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;animation:wacIn .35s ease-out both}
+.wac p{margin:0;flex:1 1 320px}
+.wac a{color:#f3d98b}
+.wac-btns{display:flex;gap:10px;flex-wrap:wrap}
+.wac button{min-height:42px;padding:0 18px;border-radius:999px;border:1px solid rgba(243,217,139,.45);background:transparent;color:#f5e9d6;font:600 14px system-ui,sans-serif;cursor:pointer}
+/* both choices look the same: no nudging (CCPA dark patterns guidelines, 2023) */
+.wac button:focus-visible{outline:2px solid #f3d98b;outline-offset:2px}
+@keyframes wacIn{from{opacity:0;translate:-50% 14px}}
+@media(prefers-reduced-motion:reduce){.wac{animation:none}}
+.wac-check{grid-column:1/-1;margin:4px 0 2px;font-size:14px;line-height:1.5}
+.wac-check label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
+.wac-check input{width:18px;height:18px;margin:2px 0 0;flex:none;accent-color:#c9a24a}
+.wac-check small{opacity:.75}
+.wac-err{margin:6px 0 0;color:#d93a3a;font-weight:600}

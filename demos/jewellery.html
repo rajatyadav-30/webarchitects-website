@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swarnika Jewellers · Gold and Diamond Jewellery</title>
+<meta name="description" content="Hallmarked gold, certified diamonds and bridal jewellery. Shop online with live gold-rate pricing, book a store visit or design a custom piece.">
+<link rel="stylesheet" href="../assets/css/fonts-jewellery.css?v=13">
+<link rel="stylesheet" href="../assets/css/jewellery.css?v=13">
+<link rel="stylesheet" href="../assets/css/consent.css?v=12">
+</head>
+<body>
+<div class="demo-bar">Demo website with sample content · Designed and built by <a href="../index.html">WebArchitects</a></div>
+<div class="ticker" aria-label="Today's rates"><div id="ticker"></div></div>
+<nav id="nav"><div class="wrap">
+  <a class="logo" href="#home"><svg viewBox="0 0 26 26" fill="none" stroke="#d8b46a" stroke-width="1.3"><path d="M13 3l5 6-5 14L8 9z"/><path d="M8 9h10M10.5 9L13 3l2.5 6M10.5 9L13 23l2.5-14"/></svg>SWARNIKA</a>
+  <ul class="links" id="links">
+    <li><a href="#home">Home</a></li><li><a href="#shop">Shop</a></li><li><a href="#bridal">Bridal</a></li><li><a href="#gold-rate">Gold rate</a></li><li><a href="#custom">Custom design</a></li><li><a href="#appointment">Book visit</a></li><li><a href="#stores">Stores</a></li><li><a href="#about">About</a></li>
+  </ul>
+  <a class="ico" href="#wishlist" aria-label="Wishlist">♡<b id="wc">0</b></a>
+  <a class="ico" href="#cart" aria-label="Bag">👜<b id="bc">0</b></a>
+  <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+</div></nav>
+
+<main>
+<section data-view="home" data-title="Swarnika Jewellers · Gold and Diamond Jewellery">
+  <div class="band" style="padding-top:clamp(30px,4vw,56px);background:radial-gradient(ellipse 45% 70% at 75% 50%,#1d3a30,transparent 100%)"><div class="wrap hero">
+    <div>
+      <span class="hi">परंपरा की चमक</span>
+      <span class="eye">Fine jewellery since 1987</span>
+      <h1>Crafted to be <em>treasured</em> for generations.</h1>
+      <p class="lead">BIS hallmarked gold, certified diamonds and bridal sets made by hand in our own workshop. Priced live on today's gold rate.</p>
+      <div class="acts"><a class="btn solid" href="#shop">Shop jewellery</a><a class="btn" href="#appointment">Book a store visit</a></div>
+    </div>
+    <div class="ring3d"><div class="carousel" id="carousel"></div><div class="floor"></div></div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <div class="head"><div><span class="eye">Shop by category</span><h2>Find your <em>piece</em></h2></div><a class="btn" href="#shop">View all</a></div>
+    <div class="cats" id="cats"></div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <div class="head"><div><span class="eye">New arrivals</span><h2>Just in from the <em>workshop</em></h2></div></div>
+    <div class="grid" id="newin"></div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap split">
+    <img alt="Gold necklace and earrings set on display" data-u="1722410180687-b05b50922362" data-w="900">
+    <div><span class="eye">The bridal edit</span><h2>For the day you will <em>never forget</em></h2><p class="mute" style="margin-top:14px">Rani haars, temple jewellery, kundan sets and polki. Try them on in a private bridal lounge with your family, with chai and no hurry.</p><div class="acts" style="margin-top:20px"><a class="btn solid" href="#bridal">Explore bridal</a><a class="btn" href="#appointment">Book bridal lounge</a></div></div>
+  </div></div>
+  <div class="band" style="padding-top:0"><div class="wrap"><div class="promise">
+    <div><svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M19 4l12 5v9c0 8-5 13-12 16C12 31 7 26 7 18V9z"/><path d="M13 19l4 4 8-8"/></svg><h3>BIS hallmarked</h3><p>Every gold piece carries its HUID hallmark.</p></div>
+    <div><svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M19 5l6 8-6 20-6-20z"/><path d="M13 13h12"/></svg><h3>Certified diamonds</h3><p>Every diamond comes with a grading certificate.</p></div>
+    <div><svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M8 14a12 12 0 0 1 22-3M30 24a12 12 0 0 1-22 3"/><path d="M30 5v6h-6M8 33v-6h6"/></svg><h3>Lifetime exchange</h3><p>Exchange old gold at today's rate, any time.</p></div>
+    <div><svg viewBox="0 0 38 38" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="6" y="12" width="26" height="18"/><path d="M6 18h26M12 12V8h14v4"/></svg><h3>Insured delivery</h3><p>Free insured shipping across India.</p></div>
+  </div></div></div>
+</section>
+
+<section data-view="shop" data-title="Shop · Swarnika Jewellers">
+  <div class="phead"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Shop</div><h1 style="font-size:clamp(40px,5vw,64px)">All <em>jewellery</em></h1></div></div>
+  <div class="band" style="padding-top:28px"><div class="wrap shop">
+    <aside class="filters" id="filters">
+      <h4>Category</h4><div id="fcat"></div>
+      <h4>Metal</h4><div id="fmet"></div>
+      <h4>Max price: <span id="pmax"></span></h4><input type="range" id="price" aria-label="Maximum price" min="5000" max="600000" step="5000" value="600000">
+      <button class="btn sm" type="button" id="clear" style="margin-top:14px;width:100%">Clear filters</button>
+    </aside>
+    <div>
+      <div class="sbar"><input type="search" id="q" placeholder="Search rings, jhumkas, bangles..." aria-label="Search"><button class="btn sm ftoggle" type="button" id="ftog">Filters</button><select id="sort" aria-label="Sort"><option value="pop">Popular</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option><option value="wt">Weight</option></select></div>
+      <p class="mute" id="count" style="font-size:14px"></p>
+      <div class="grid" id="sgrid" style="grid-template-columns:repeat(3,minmax(0,1fr))"></div>
+    </div>
+  </div></div>
+</section>
+
+<section data-view="bridal" data-title="Bridal · Swarnika Jewellers">
+  <div class="phead"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Bridal</div><span class="hi">दुल्हन संग्रह</span><h1 style="font-size:clamp(40px,5vw,64px)">The <em>bridal</em> edit</h1></div></div>
+  <div class="band" style="padding-top:30px"><div class="wrap">
+    <div class="split" style="margin-bottom:40px"><img alt="Bride in red and gold" data-u="1617633150878-7df1d12a9a57" data-w="900"><div><h2>Your look, <em>head to toe</em></h2><p class="mute" style="margin-top:14px">Maang tikka, necklace sets, jhumkas, bangles and haath phool, matched to your lehenga colour. Book the bridal lounge and our stylist will put together three looks for you to try.</p><ul class="mute"><li>Private lounge for up to 8 family members</li><li>Matching to your outfit photos</li><li>Old gold exchange at today's rate</li><li>Easy monthly gold savings scheme</li></ul><a class="btn solid" href="#appointment" style="margin-top:10px">Book bridal lounge</a></div></div>
+    <div class="grid" id="bgrid"></div>
+  </div></div>
+</section>
+
+<section data-view="product" data-title="Product · Swarnika Jewellers">
+  <div class="band" style="padding-top:26px"><div class="wrap" id="pdp"></div></div>
+</section>
+
+<section data-view="wishlist" data-title="Wishlist · Swarnika Jewellers">
+  <div class="phead"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Wishlist</div><h1 style="font-size:clamp(40px,5vw,64px)">Your <em>wishlist</em></h1></div></div>
+  <div class="band" style="padding-top:30px"><div class="wrap"><div class="grid" id="wgrid"></div></div></div>
+</section>
+
+<section data-view="cart" data-title="Your bag · Swarnika Jewellers">
+  <div class="phead"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Bag</div><h1 style="font-size:clamp(40px,5vw,64px)">Your <em>bag</em></h1></div></div>
+  <div class="band" style="padding-top:30px"><div class="wrap" id="cartw"></div></div>
+</section>
+
+<section data-view="gold-rate" data-title="Today's gold rate · Swarnika Jewellers">
+  <div class="phead"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Gold rate</div><h1 style="font-size:clamp(40px,5vw,64px)">Today's <em>gold rate</em></h1><p class="mute" style="margin-top:12px" id="rdate"></p></div></div>
+  <div class="band" style="padding-top:30px"><div class="wrap">
+    <div class="rates" id="rates"></div>
+    <div class="calc">
+      <div class="box"><h3 style="margin-bottom:14px">Jewellery price calculator</h3>
+        <div class="two"><div class="f"><label class="l" for="cpur">Purity</label><select id="cpur"><option value="22K">22K (916)</option><option value="18K">18K (750)</option><option value="24K">24K (999)</option></select></div><div class="f"><label class="l" for="cwt">Weight (grams)</label><input id="cwt" type="number" min="0.5" step="0.1" value="10"></div></div>
+        <div class="f"><label class="l" for="cmk">Making charges: <span id="cmkv">12%</span></label><input id="cmk" type="range" min="6" max="25" value="12" style="accent-color:var(--gold);padding:0;border:0"></div>
+        <table class="spec" id="cbrk"></table>
+      </div>
+      <div class="box"><h3>22K rate, last 10 days</h3><p class="mute" style="font-size:14px">Sample trend for this demo.</p><div class="chart" id="chart"></div><div class="clab"><span>10 days ago</span><span>Today</span></div></div>
+    </div>
+  </div></div>
+</section>
+
+<section data-view="custom" data-title="Custom design · Swarnika Jewellers">
+  <div class="phead"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Custom design</div><h1 style="font-size:clamp(40px,5vw,64px)">Design it <em>with us</em></h1><p class="mute" style="margin-top:12px">Share an idea or a photo. Our designer sends a sketch within 48 hours.</p></div></div>
+  <div class="band" style="padding-top:30px"><div class="wrap split" style="align-items:start">
+    <form class="box" id="cform" novalidate>
+      <div class="f"><span class="l">Reference photo (optional)</span><label class="drop" id="drop" for="cfile">Tap to add a photo of a design you like<input type="file" id="cfile" accept="image/*" hidden><img id="cprev" alt="" hidden></label></div>
+      <div class="two"><div class="f"><label class="l" for="ctype">Piece</label><select id="ctype"><option>Ring</option><option>Necklace</option><option>Earrings</option><option>Bangles</option><option>Remake old jewellery</option></select></div><div class="f"><label class="l" for="cbud">Budget</label><select id="cbud"><option>Under ₹50,000</option><option>₹50,000 to ₹1.5 lakh</option><option>₹1.5 to 5 lakh</option><option>Above ₹5 lakh</option></select></div></div>
+      <div class="f"><label class="l" for="cidea">Describe your idea</label><textarea id="cidea" rows="3" placeholder="A ring with my mother's initials, peacock motif..."></textarea></div>
+      <div class="two"><div class="f"><label class="l" for="cname">Name</label><input id="cname"></div><div class="f"><label class="l" for="cph">Phone</label><input id="cph" type="tel"></div></div>
+      <p class="err" id="cerr" hidden></p><button class="btn solid" type="submit">Send my idea</button><div id="cok"></div>
+    </form>
+    <div><img alt="Jewellery showroom" data-u="1764512680324-048f158cab2b" data-w="900"><ol class="mute" style="margin-top:18px"><li>Talk to a designer about style, metal and budget.</li><li>Approve a sketch and a wax model.</li><li>Your piece is crafted, hallmarked and delivered in 2 to 4 weeks.</li></ol></div>
+  </div></div>
+</section>
+
+<section data-view="appointment" data-title="Book a visit · Swarnika Jewellers">
+  <div class="phead"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Book a visit</div><h1 style="font-size:clamp(40px,5vw,64px)">Book a <em>private viewing</em></h1></div></div>
+  <div class="band" style="padding-top:30px"><div class="wrap split" style="align-items:start">
+    <form class="box" id="aform" novalidate>
+      <div class="f"><span class="l">How would you like to meet?</span><div class="pays"><label><input type="radio" name="am" value="Store visit" checked> Store visit</label><label><input type="radio" name="am" value="Video call"> Video call</label></div></div>
+      <div class="two"><div class="f"><label class="l" for="ast">Store</label><select id="ast"><option>Johari Bazaar</option><option>City Centre Mall</option><option>MG Road</option></select></div><div class="f"><label class="l" for="ad">Date</label><input id="ad" type="date"></div></div>
+      <div class="two"><div class="f"><label class="l" for="at">Time</label><select id="at"><option>11:00</option><option>12:30</option><option>15:00</option><option>17:00</option><option>19:00</option></select></div><div class="f"><label class="l" for="ai">Interested in</label><select id="ai"><option>Bridal sets</option><option>Diamonds</option><option>Everyday gold</option><option>Custom design</option><option>Old gold exchange</option></select></div></div>
+      <div class="two"><div class="f"><label class="l" for="an">Name</label><input id="an"></div><div class="f"><label class="l" for="ap">Phone</label><input id="ap" type="tel"></div></div>
+      <p class="err" id="aerr" hidden></p><button class="btn solid" type="submit">Request appointment</button><div id="aok"></div>
+    </form>
+    <img alt="Showroom display" data-u="1775021723698-b9afeaa084d1" data-w="900">
+  </div></div>
+</section>
+
+<section data-view="stores" data-title="Stores · Swarnika Jewellers">
+  <div class="phead"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / Stores</div><h1 style="font-size:clamp(40px,5vw,64px)">Our <em>stores</em></h1></div></div>
+  <div class="band" style="padding-top:30px"><div class="wrap">
+    <div class="stores" id="storelist"></div>
+    <h2 style="margin:50px 0 20px">Policies and <em>care</em></h2>
+    <div class="pol">
+      <details open><summary>Hallmarking and purity</summary><p>All gold jewellery is BIS hallmarked with a 6-digit HUID code you can check on the BIS Care app. Purity is printed on your invoice.</p></details>
+      <details><summary>Exchange and buyback</summary><p>Exchange gold jewellery at 100% of today's gold value, or sell it back at 98%. Diamonds are exchanged at 90% of the invoice value.</p></details>
+      <details><summary>Returns</summary><p>Online orders can be returned within 15 days in original condition. Custom pieces cannot be returned.</p></details>
+      <details><summary>Jewellery care</summary><p>Store pieces separately in soft pouches, keep away from perfume and water, and bring them in for a free cleaning every six months.</p></details>
+    </div>
+  </div></div>
+</section>
+
+<section data-view="about" data-title="About · Swarnika Jewellers">
+  <div class="phead"><div class="wrap"><div class="crumb"><a href="#home">Home</a> / About</div><span class="hi">हमारी विरासत</span><h1 style="font-size:clamp(40px,5vw,64px)">Our <em>heritage</em></h1></div></div>
+  <div class="band" style="padding-top:30px"><div class="wrap split">
+    <div><h2>Four decades of <em>trust</em></h2><p class="mute" style="margin-top:14px">Shri Mohan Lal Soni opened a small shop in Johari Bazaar in 1987 with one promise: honest weight and honest purity. His children and grandchildren still keep that promise, with 40 karigars in our own workshop and three stores today.</p><p class="mute">Every piece is weighed in front of you, every rate is shown on the bill, and every customer is family.</p><a class="btn solid" href="#stores" style="margin-top:10px">Visit a store</a></div>
+    <img alt="Woman in gold and red sari wearing jewellery" data-u="1594140700783-f9e70c7abc25" data-w="900">
+  </div></div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div><a class="logo" href="#home">SWARNIKA</a><p class="mute" style="margin-top:12px">Hallmarked gold and certified diamonds since 1987. Three stores and free insured delivery across India.</p><div class="soc"><a href="#" data-toast="Instagram opens here on the real site">IG</a><a href="#" data-toast="Facebook opens here on the real site">FB</a><a href="#" data-toast="YouTube opens here on the real site">YT</a></div></div>
+    <div><h4>Shop</h4><ul><li><a href="#shop">All jewellery</a></li><li><a href="#bridal">Bridal</a></li><li><a href="#wishlist">Wishlist</a></li><li><a href="#cart">Bag</a></li></ul></div>
+    <div><h4>Services</h4><ul><li><a href="#gold-rate">Gold rate and calculator</a></li><li><a href="#custom">Custom design</a></li><li><a href="#appointment">Book a visit</a></li><li><a href="#stores">Exchange policy</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="#about">Our heritage</a></li><li><a href="#stores">Stores</a></li><li><a href="tel:+918127680316">+91 81276 80316</a></li><li><a href="https://wa.me/918127680316" target="_blank" rel="noopener">WhatsApp</a></li></ul></div>
+  </div>
+  <div class="fbot"><span>© Swarnika Jewellers · Demo website, all names, rates and prices are samples · Photos: Unsplash</span><span>Website by <a href="../index.html">WebArchitects</a></span></div>
+</div></footer>
+<a class="wa" href="https://wa.me/918127680316" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32"><path fill="#fff" d="M16 3.5A12.4 12.4 0 0 0 5.3 22.2L3.6 28.4l6.4-1.7A12.4 12.4 0 1 0 16 3.5zm0 22.6a10.2 10.2 0 0 1-5.2-1.4l-.4-.2-3.8 1 1-3.7-.2-.4A10.2 10.2 0 1 1 16 26.1zm5.6-7.6c-.3-.2-1.8-.9-2.1-1-.3-.1-.5-.2-.7.2l-1 1.2c-.2.2-.4.2-.7.1a8.4 8.4 0 0 1-4.1-3.6c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1.1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2.1-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.2-.3-.3-.6-.4z"/></svg></a>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="../assets/js/jewellery.js?v=12"></script>
+<script src="../assets/js/consent.js?v=12"></script>
+</body>
+</html>
