@@ -5,7 +5,7 @@
 <head>
 
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com data: blob:; connect-src 'self' https://formsubmit.co https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; base-uri 'self'; form-action 'self'; object-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -18,15 +18,27 @@
 
 <title>Privacy policy · WebArchitects</title>
 
+<link rel="canonical" href="https://webarchitects.online/privacy.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="WebArchitects">
+<meta property="og:title" content="Privacy policy · WebArchitects">
+<meta property="og:description" content="How WebArchitects collects, uses and protects your personal data under the DPDP Act, 2023.">
+<meta property="og:url" content="https://webarchitects.online/privacy.html">
+<meta property="og:image" content="https://webarchitects.online/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 
-<link rel="stylesheet" href="/assets/css/fonts-site.css?v=17">
+<link rel="stylesheet" href="/assets/css/fonts-site.css?v=20">
 
-<link rel="stylesheet" href="/assets/css/site.css?v=17">
+<link rel="stylesheet" href="/assets/css/site.css?v=20">
 
-<link rel="stylesheet" href="/assets/css/consent.css?v=17">
+<link rel="stylesheet" href="/assets/css/consent.css?v=20">
 
 </head>
 
@@ -60,11 +72,11 @@
 
 <table class="ptable"><thead><tr><th>Data</th><th>Why</th><th>Kept for</th></tr></thead><tbody>
 
-<tr><td>Name, phone or email, business name (optional), services needed, project size, message: from the enquiry form, sent to us on WhatsApp</td><td>To reply to your enquiry and prepare a quote</td><td>24 months, then deleted</td></tr>
+<tr><td>Name, phone or email, business name (optional), services needed, project size, message: from the enquiry form, sent to us on WhatsApp and to our email inbox</td><td>To reply to your enquiry and prepare a quote</td><td>24 months, then deleted</td></tr>
 
 <tr><td>Your consent, with the date and time</td><td>Proof that you agreed, as the law requires</td><td>As long as the enquiry is kept</td></tr>
 
-<tr><td>A one-way scrambled code made from your internet address</td><td>To block spam and abuse of the form</td><td>As long as the enquiry is kept</td></tr>
+<tr><td>Only if you choose "Allow all": pages visited, time on the site, device and browser type, and approximate city, collected by Google Analytics</td><td>To see which pages help visitors and improve the website</td><td>Up to 14 months, then deleted by Google</td></tr>
 
 </tbody></table>
 
@@ -74,11 +86,11 @@
 
 <h2>Cookies and browser storage</h2>
 
-<p>We do not use advertising cookies, tracking pixels, analytics tools or social media plugins. Fonts, images and code are all served from our own website, so no other company learns that you visited.</p>
+<p>We do not use advertising cookies, tracking pixels or social media plugins. Fonts, images and code are served from our own website. We use Google Analytics to count visits only if you choose "Allow all". With "Essential only", no analytics code loads and no other company learns that you visited.</p>
 
 <p>The website stores a few items in your own browser (local storage), never on our servers:</p>
 
-<ul><li><b>Essential:</b> your privacy choice, and the carts, bills and bookings you create in the demo websites, so the demos work.</li><li><b>Optional, only if you allow it:</b> an unfinished enquiry form, so you do not lose what you typed.</li></ul>
+<ul><li><b>Essential:</b> your privacy choice, and the carts, bills and bookings you create in the demo websites, so the demos work.</li><li><b>Optional, only if you allow it:</b> an unfinished enquiry form, so you do not lose what you typed, and Google Analytics cookies (names starting with _ga), which count visits without telling us who you are. Advertising features of Google Analytics are switched off.</li></ul>
 
 <p>You can change your choice at any time with <button type="button" class="lf-btn inline" data-consent-open>Privacy choices</button>, or clear it by clearing your browser data.</p>
 
@@ -98,13 +110,13 @@
 
 <h2>Who we share it with</h2>
 
-<p>We do not sell, rent or share your data for marketing. It is stored by our hosting provider, which processes it only for us. If you message us on WhatsApp or by email, that conversation is also handled by those services under their own privacy policies. We disclose data to authorities only when the law requires it.</p>
+<p>We do not sell, rent or share your data for marketing. Enquiries are delivered to our email inbox by FormSubmit (formsubmit.co), which processes them only to deliver them to us. If you allow analytics, visit statistics are processed by Google Analytics (Google LLC). These services may process data outside India. If you message us on WhatsApp or by email, that conversation is also handled by those services under their own privacy policies. We disclose data to authorities only when the law requires it.</p>
 
 
 
 <h2>How we protect it</h2>
 
-<ul><li>Encrypted connections (HTTPS) on the whole website.</li><li>The enquiry form sends your message to us on WhatsApp. When our enquiry server is running, a copy is also stored in a private database that cannot be reached from the web.</li><li>Only WebArchitects can view enquiries, through a password-protected admin page that limits failed logins.</li><li>The form is protected against spam and automated abuse.</li><li>A daily backup of the enquiry database is kept for 7 days, then replaced.</li></ul>
+<ul><li>Encrypted connections (HTTPS) on the whole website.</li><li>The enquiry form sends your message to us on WhatsApp, and a copy to our private email inbox over an encrypted connection.</li><li>Only WebArchitects can read enquiries, in a password-protected email account.</li><li>The form is protected against spam and automated abuse.</li></ul>
 
 <p>If a personal data breach happens, we will inform affected people and the Data Protection Board of India as the law requires.</p>
 
@@ -158,7 +170,7 @@
   </div>
 </div></footer>
 
-<script src="/assets/js/consent.js?v=17"></script>
+<script src="/assets/js/consent.js?v=20"></script>
 
 </body>
 

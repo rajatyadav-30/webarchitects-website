@@ -157,7 +157,7 @@ textarea{min-height:120px;resize:vertical}
 fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
 fieldset legend{margin-bottom:10px}
 .ck{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--line2);border-radius:999px;cursor:pointer;font:400 15px Urbanist,sans-serif;letter-spacing:0;text-transform:none;color:var(--ink)}
-.ck input{width:18px;height:18px;accent-color:#f6e7c8}
+.ck input{width:22px;height:22px;accent-color:#f6e7c8}
 .out{grid-column:1/-1;background:#12060a;border:1px solid var(--line2);border-radius:18px;padding:18px;display:none}
 .out.on{display:block}
 .out pre{white-space:pre-wrap;font:15px/1.55 Urbanist,sans-serif;margin:0 0 14px}

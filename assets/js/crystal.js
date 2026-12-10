@@ -10,7 +10,11 @@ const playLoop=()=>{
  const still=new Image();still.className='loop';still.alt='';still.setAttribute('aria-hidden','true');still.src='assets/crystal/f000.webp';
  box.append(still,wrap);
  new IntersectionObserver(e=>document.documentElement.classList.toggle('hero-off',!e[0].isIntersecting)).observe(box);still.decode().catch(()=>{}).then(()=>box.classList.add('live','frames'));
- im.src='assets/crystal/loop.webp';im.decode().catch(()=>{}).then(()=>{box.insertBefore(im,still.nextSibling);requestAnimationFrame(()=>{im.classList.add('on');setTimeout(()=>still.remove(),900)})});
+ /* the moving loop is a large file: fetch it only after the page has loaded, and skip it on slow or metered connections and for reduced motion (the still frame stays) */
+ const cn=navigator.connection||{};
+ if(cn.saveData||/(^|-)(2g|3g)$/.test(cn.effectiveType||'')||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+ const later=f=>document.readyState==='complete'?setTimeout(f,400):addEventListener('load',()=>setTimeout(f,400),{once:true});
+ later(()=>{im.src='assets/crystal/loop.webp?v=2';im.decode().catch(()=>{}).then(()=>{box.insertBefore(im,still.nextSibling);requestAnimationFrame(()=>{im.classList.add('on');setTimeout(()=>still.remove(),900)})})});
 };
 const go=()=>{
  const r=new T.WebGLRenderer({antialias:true,alpha:true,powerPreference:'high-performance'});if(!r.getContext())return;

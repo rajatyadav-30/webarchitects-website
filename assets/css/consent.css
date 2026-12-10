@@ -13,6 +13,6 @@
 @media(prefers-reduced-motion:reduce){.wac{animation:none}}
 .wac-check{grid-column:1/-1;margin:4px 0 2px;font-size:14px;line-height:1.5}
 .wac-check label{display:flex;gap:10px;align-items:flex-start;cursor:pointer}
-.wac-check input{width:18px;height:18px;margin:2px 0 0;flex:none;accent-color:#c9a24a}
+.wac-check input{width:22px;height:22px;margin:2px 0 0;flex:none;accent-color:#c9a24a}
 .wac-check small{opacity:.75}
 .wac-err{margin:6px 0 0;color:#d93a3a;font-weight:600}
