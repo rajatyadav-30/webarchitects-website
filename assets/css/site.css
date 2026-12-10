@@ -1,7 +1,7 @@
 :root{color-scheme:dark;--bg:#14070b;--panel:#1d0c12;--panel2:#251018;--line:#33161f;--line2:#4a2230;--ink:#f5e9d6;--mute:#b9a08f;--prism:linear-gradient(90deg,#8a6420,#f3d98b,#c9a24a,#fff1c7,#b8892f,#f3d98b);--gold:#c9a24a;--gold2:#f3d98b}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:auto}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Urbanist,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 a{color:inherit}
 img,svg{max-width:100%}
 h1,h2,h3{font-weight:300;letter-spacing:-.04em;line-height:1;margin:0;text-wrap:balance}
@@ -16,7 +16,7 @@ p{margin:0 0 12px}
 .eye,.mono{font:500 12px/1.4 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:#cbb39a}
 .eye{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px}
 .eye::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold2);box-shadow:0 0 10px var(--gold)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;border:1px solid var(--line2);background:transparent;color:var(--ink);font:500 16px Urbanist,sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap;transition:background .25s,color .25s,box-shadow .25s,transform .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;border:1px solid var(--line2);background:transparent;color:var(--ink);font:500 16px "Plus Jakarta Sans",sans-serif;text-decoration:none;cursor:pointer;white-space:nowrap;transition:background .25s,color .25s,box-shadow .25s,transform .2s}
 .btn:hover{border-color:#7a3d4c;transform:translateY(-1px)}
 .btn.cream{background:linear-gradient(#f6dd95,#c9a24a);color:#14070b;border-color:transparent;box-shadow:0 0 0 1px rgba(243,217,139,.35),0 10px 30px -10px rgba(201,162,74,.55),inset 0 -2px 4px rgba(0,0,0,.18)}
 .btn.cream:hover{box-shadow:0 0 0 1px rgba(243,217,139,.6),0 10px 40px -8px rgba(201,162,74,.7)}
@@ -151,16 +151,16 @@ form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;backgro
 .f{display:flex;flex-direction:column;gap:8px}
 .f.full,fieldset{grid-column:1/-1}
 label,legend{font:500 12px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:#cbb39a}
-input,select,textarea{font:16px Urbanist,sans-serif;padding:14px 16px;border:1px solid var(--line2);border-radius:14px;background:#12060a;color:var(--ink);width:100%}
+input,select,textarea{font:16px "Plus Jakarta Sans",sans-serif;padding:14px 16px;border:1px solid var(--line2);border-radius:14px;background:#12060a;color:var(--ink);width:100%}
 input:focus,select:focus,textarea:focus{border-color:#f6e7c8;outline:none}
 textarea{min-height:120px;resize:vertical}
 fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
 fieldset legend{margin-bottom:10px}
-.ck{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--line2);border-radius:999px;cursor:pointer;font:400 15px Urbanist,sans-serif;letter-spacing:0;text-transform:none;color:var(--ink)}
+.ck{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1px solid var(--line2);border-radius:999px;cursor:pointer;font:400 15px "Plus Jakarta Sans",sans-serif;letter-spacing:0;text-transform:none;color:var(--ink)}
 .ck input{width:22px;height:22px;accent-color:#f6e7c8}
 .out{grid-column:1/-1;background:#12060a;border:1px solid var(--line2);border-radius:18px;padding:18px;display:none}
 .out.on{display:block}
-.out pre{white-space:pre-wrap;font:15px/1.55 Urbanist,sans-serif;margin:0 0 14px}
+.out pre{white-space:pre-wrap;font:15px/1.55 "Plus Jakarta Sans",sans-serif;margin:0 0 14px}
 .err{color:#ff8a8a;grid-column:1/-1;margin:0}
 .note{font-size:13px;color:var(--mute);margin-top:12px}
 /* dialog */
@@ -322,3 +322,52 @@ footer.lfoot .wrap{padding:0 max(4vw,16px)}
 .lf-biz p{margin:0 0 8px;line-height:1.6}
 .lf-biz a{color:#cbb39a}
 .lf-copy{margin-top:12px!important;font-size:13px}
+
+
+/* ===== 2026-12 refresh: cleaner type and calmer layout ===== */
+body{font-size:16.5px;line-height:1.65;letter-spacing:-.005em}
+h1,h2,h3{font-weight:600;letter-spacing:-.03em;line-height:1.08}
+h2{font-size:clamp(32px,3.8vw,54px)}
+h3{font-size:20px;font-weight:600;letter-spacing:-.015em}
+.head{margin-bottom:44px}
+.head p{font-size:17px;line-height:1.65}
+.eye{margin-bottom:16px}
+.btn{font:600 15px "Plus Jakarta Sans",sans-serif;letter-spacing:-.005em}
+.menu a{font-size:14.5px;font-weight:500}
+.hpin h1{font-weight:600;letter-spacing:-.055em;line-height:.9}
+.hstate{font-weight:500;letter-spacing:-.03em}
+.hside b{font-weight:600;font-size:36px}
+.stats b{font-weight:600;font-size:clamp(34px,3.6vw,52px);letter-spacing:-.03em}
+.mqt span{font-weight:600;font-size:clamp(28px,4vw,56px);letter-spacing:-.03em}
+.card h3{font-size:clamp(22px,2vw,28px);font-weight:600;letter-spacing:-.025em}
+.step h3{font-size:22px;font-weight:600}
+.cinfo dd{font-size:19px;font-weight:500}
+footer h2{font-size:clamp(44px,7vw,112px);font-weight:600;letter-spacing:-.045em}
+.stmt p{font-weight:500;letter-spacing:-.02em}
+.ind h3{font-size:19px}
+/* headings fade up instead of being masked, so letters are never clipped */
+.w{overflow:visible;padding-bottom:0;margin-bottom:0}
+.w>span{transform:translateY(.4em);opacity:0;transition:transform .9s cubic-bezier(.16,1,.3,1),opacity .9s ease}
+.in .w>span,.in.w>span,.wdone .w>span{transform:none;opacity:1}
+@media(prefers-reduced-motion:reduce){.w>span{opacity:1}}
+
+/* What we do: service cards */
+.svcgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.svc{position:relative;display:flex;flex-direction:column;gap:12px;text-align:left;padding:28px 26px 24px;background:linear-gradient(180deg,var(--panel),rgba(29,12,18,.55));border:1px solid var(--line);border-radius:20px;color:inherit;font:inherit;cursor:pointer;overflow:hidden;transition:border-color .3s,transform .3s,background .3s}
+.svc::after{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:var(--prism);opacity:0;transition:opacity .3s}
+.svc:hover{border-color:var(--line2);transform:translateY(-4px);background:linear-gradient(180deg,var(--panel2),var(--panel))}
+.svc:hover::after{opacity:1}
+.sico{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:rgba(243,217,139,.08);border:1px solid rgba(243,217,139,.18);color:var(--gold2)}
+.sico svg{width:22px;height:22px}
+.svc h3{font-size:20px;margin-top:6px}
+.svc p{margin:0;font-size:15px;line-height:1.6;color:var(--mute)}
+.svc .more{margin-top:auto;padding-top:8px;font-size:14px;font-weight:600;color:#e6cf9c;display:inline-flex;align-items:center;gap:6px}
+.svc .more i{font-style:normal;transition:transform .25s}
+.svc:hover .more i{transform:translateX(4px)}
+.svc .pop{position:absolute;right:18px;top:20px;font:500 10.5px "JetBrains Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:#14070b;background:linear-gradient(#f6dd95,#c9a24a);padding:4px 8px;border-radius:999px}
+@media(max-width:1000px){.svcgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.svcgrid{grid-template-columns:1fr}.svc{padding:22px 20px}}
+
+/* Industries: an even grid for 10 cards */
+@media(min-width:1101px){.inds{grid-template-columns:repeat(5,minmax(0,1fr))}.ind{min-height:200px;padding:24px}}
+@media(max-width:480px){.docnav .wrap{gap:12px}.docnav .logo{letter-spacing:.18em;font-size:13px}.docnav .dn-links{gap:12px}.docnav .dn-links a{font-size:14px}}
