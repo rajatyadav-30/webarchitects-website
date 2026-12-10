@@ -14,7 +14,7 @@
   /* ---------- Google Analytics 4: loads only after "Allow all" ----------
      Paste your Measurement ID (Google Analytics > Admin > Data streams > Web) between the quotes,
      e.g. 'G-AB12CD34EF'. Left empty, no analytics code ever loads. Demo pages never load it. */
-  const GA_ID = '';
+  const GA_ID = 'G-SE2BSV8DSG';
   let gaOn = false;
   const loadGA = () => {
     if (gaOn || !GA_ID || inDemo || window.waConsent() !== 'all') return;
