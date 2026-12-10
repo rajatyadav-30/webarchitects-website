@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f3f1ec">
+<title>Atelier Rekha · Architects and Interior Designers, Chandigarh</title>
+<meta name="description" content="Atelier Rekha designs homes, workplaces, interiors and landscapes across the Chandigarh Tricity and Punjab. See our projects, estimate your design fee and book a consultation.">
+<link rel="stylesheet" href="../assets/css/fonts-architects.css?v=3">
+<link rel="stylesheet" href="../assets/css/architects.css?v=3">
+<link rel="stylesheet" href="../assets/css/consent.css?v=21">
+</head>
+<body>
+<div class="demo-bar">Demo website with sample projects · Designed and built by <a href="../index.html">WebArchitects</a></div>
+
+<nav id="nav"><div class="wrap">
+  <a class="logo" href="#top" aria-label="Atelier Rekha home"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 34h32M8 34V14l12-8 12 8v20M14 34V20h12v14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Atelier <b>Rekha</b></span></a>
+  <ul class="links" id="links">
+    <li><a href="#work">Work</a></li><li><a href="#services">Services</a></li><li><a href="#process">Process</a></li><li><a href="#estimate">Fee estimate</a></li><li><a href="#studio">Studio</a></li><li><a href="#contact" class="cta">Book a consultation</a></li>
+  </ul>
+  <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+</div></nav>
+
+<main id="top">
+<header class="hero"><div class="wrap">
+  <div class="hcopy">
+    <span class="eye">Architecture · Interiors · Landscape — Chandigarh, est. 2011</span>
+    <h1>Spaces shaped by <em>light</em>, built for the way you live.</h1>
+    <p class="lead">We design homes, workplaces and public spaces across the Tricity and Punjab: honest materials, deep verandahs, cross-ventilation and gardens that cool the house in June.</p>
+    <div class="acts"><a class="btn dark" href="#work">See our work</a><a class="btn" href="#estimate">Estimate your design fee</a></div>
+  </div>
+  <figure class="hdraw" id="hdraw" aria-label="Line drawing of a modern brick house with a deep verandah"></figure>
+</div>
+<div class="wrap hnums"><div><b>140+</b><span>Projects completed</span></div><div><b>12</b><span>Design awards</span></div><div><b>38</b><span>Homes in the Tricity</span></div><div><b>15 yrs</b><span>Of practice</span></div></div>
+</header>
+
+<section class="band" id="work"><div class="wrap">
+  <div class="head"><div><span class="eye">Selected work</span><h2>Projects that <em>age well</em></h2></div><div class="chips" id="wf" role="group" aria-label="Filter projects"></div></div>
+  <div class="works" id="works"></div>
+</div></section>
+
+<section class="band dark" id="services"><div class="wrap">
+  <div class="head"><div><span class="eye">Services</span><h2>From the first sketch <em>to the keys</em></h2></div><p>One studio for design, approvals and site supervision, so nothing is lost between the drawing and the building.</p></div>
+  <div class="svcs" id="svcs"></div>
+</div></section>
+
+<section class="band" id="process"><div class="wrap">
+  <div class="head"><div><span class="eye">How we work</span><h2>Six stages, <em>no surprises</em></h2></div><p class="mute">You approve every stage before we move on. Our fee is split across the stages, so you only pay for work you've seen.</p></div>
+  <ol class="steps" id="steps"></ol>
+</div></section>
+
+<section class="band paper" id="estimate"><div class="wrap est">
+  <div>
+    <span class="eye">Fee and budget estimate</span><h2>What will your project <em>cost?</em></h2>
+    <p class="mute">A quick, honest range based on recent Tricity projects. Your exact quote follows a site visit.</p>
+    <form class="estf" id="estf">
+      <fieldset><legend>Project type</legend><div class="opts" id="etype"></div></fieldset>
+      <label class="rng">Built-up area <b id="eav"></b><input type="range" id="ea" min="500" max="20000" step="100" value="3200"></label>
+      <fieldset><legend>Finish level</legend><div class="opts" id="efin"></div></fieldset>
+      <fieldset><legend>Scope</legend><div class="chk" id="escope"></div></fieldset>
+    </form>
+  </div>
+  <div class="estout" aria-live="polite">
+    <span class="eye">Your estimate</span>
+    <div class="ebig"><span>Design fee</span><b id="efee"></b></div>
+    <div class="ebig"><span>Construction budget</span><b id="ecost"></b></div>
+    <div class="ebig"><span>Timeline</span><b id="etime"></b></div>
+    <div class="bars" id="ebars"></div>
+    <a class="btn dark" href="#contact" id="esend">Discuss this estimate</a>
+    <p class="fine">Indicative only. Excludes land, GST and statutory fees.</p>
+  </div>
+</div></section>
+
+<section class="band" id="studio"><div class="wrap">
+  <div class="studio">
+    <div><span class="eye">The studio</span><h2>Small team, <em>big care</em></h2>
+      <p class="lead">Rekha means “line” in Hindi. Every building starts as one line on paper, and we follow it all the way to site. We are a team of eleven architects, interior designers and site engineers working from a converted courtyard house in Sector 9.</p>
+      <blockquote>“Build for the climate first and the photographs second. A house that stays cool in June is the most beautiful house on the street.”<cite>Ar. Meera Sandhu, founding principal</cite></blockquote>
+    </div>
+    <div class="team" id="team"></div>
+  </div>
+  <div class="press" id="press"></div>
+</div></section>
+
+<section class="band dark" id="contact"><div class="wrap contact">
+  <div><span class="eye">Book a consultation</span><h2>Tell us about <em>your site</em></h2>
+    <p>The first meeting at our studio is free. Bring your plot papers or a few photos, and we'll sketch ideas with you on the table.</p>
+    <dl><dt>Studio</dt><dd>House 0, Sector 9, Chandigarh (sample address)</dd><dt>Call</dt><dd>+91 90000 00000 (sample)</dd><dt>Email</dt><dd>studio@atelierrekha.example</dd><dt>Hours</dt><dd>Monday to Saturday, 10:00 to 18:30</dd></dl>
+  </div>
+  <form class="cform" id="cform" novalidate>
+    <div class="two"><div class="f"><label for="cn">Your name</label><input id="cn" autocomplete="name"></div><div class="f"><label for="cp">Phone</label><input id="cp" type="tel" autocomplete="tel"></div></div>
+    <div class="two"><div class="f"><label for="ct">Project</label><select id="ct"><option>New home</option><option>Renovation</option><option>Interiors only</option><option>Office or commercial</option><option>Farmhouse or landscape</option></select></div><div class="f"><label for="cl">Site location</label><input id="cl" placeholder="e.g. Sector 79, Mohali"></div></div>
+    <div class="f"><label for="cm">A few lines about the project</label><textarea id="cm" rows="3" placeholder="Plot size, family, must-haves, timeline"></textarea></div>
+    <p class="err" id="cerr" role="alert" hidden></p>
+    <button class="btn light" type="submit">Request a consultation</button>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div><a class="logo" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 34h32M8 34V14l12-8 12 8v20M14 34V20h12v14" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>Atelier <b>Rekha</b></span></a><p class="mute">Architecture, interiors and landscape. Chandigarh, since 2011.</p></div>
+    <div><h4>Studio</h4><ul><li><a href="#work">Projects</a></li><li><a href="#services">Services</a></li><li><a href="#studio">About</a></li></ul></div>
+    <div><h4>Clients</h4><ul><li><a href="#process">How we work</a></li><li><a href="#estimate">Fee estimate</a></li><li><a href="#contact">Consultation</a></li></ul></div>
+    <div><h4>More</h4><ul><li><a href="#" data-toast="Instagram page opens here on the real site">Instagram</a></li><li><button type="button" class="lnk" data-consent-open>Privacy choices</button></li></ul></div>
+  </div>
+  <div class="fbot"><span>© Atelier Rekha · Demo website: names, projects, awards and figures are samples · Drawings made in code</span><span>Website by <a href="../index.html">WebArchitects</a></span></div>
+</div></footer>
+
+<div class="modal" id="wm" role="dialog" aria-modal="true" aria-labelledby="wmt" hidden><div class="mbox" id="wmbox"></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="../assets/js/architects.js?v=2"></script>
+<script src="../assets/js/consent.js?v=21"></script>
+</body>
+</html>

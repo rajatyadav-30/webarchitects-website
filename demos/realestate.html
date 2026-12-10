@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; connect-src 'self'; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0f2a24">
+<title>Tricity Nest Realty · Homes in Mohali, Chandigarh and Panchkula</title>
+<meta name="description" content="Buy, rent or sell homes, plots and shops across the Chandigarh Tricity. RERA-registered listings, site visits, home-loan EMI calculator and honest local advice.">
+<link rel="stylesheet" href="../assets/css/fonts-realestate.css?v=3">
+<link rel="stylesheet" href="../assets/css/realestate.css?v=3">
+<link rel="stylesheet" href="../assets/css/consent.css?v=21">
+</head>
+<body>
+<div class="demo-bar">Demo website with sample listings · Designed and built by <a href="../index.html">WebArchitects</a></div>
+
+<nav id="nav"><div class="wrap">
+  <a class="logo" href="#home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 16 5l12 10v12H4z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M12 27v-7h8v7" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>Tricity Nest</a>
+  <ul class="links" id="links">
+    <li><a href="#listings">Buy</a></li><li><a href="#listings" data-deal="rent">Rent</a></li><li><a href="#sell">Sell</a></li><li><a href="#localities">Localities</a></li><li><a href="#emi">Home loan</a></li><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="shortb" id="shortb" type="button" aria-label="Shortlisted homes">♡ <b id="sc">0</b></button>
+  <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false">☰</button>
+</div></nav>
+
+<main id="home">
+<header class="hero"><div class="wrap">
+  <div class="hcopy">
+    <span class="eye">Mohali · Chandigarh · Zirakpur · Panchkula · New Chandigarh</span>
+    <h1>Find a home that <em>fits your life</em>, not just your budget.</h1>
+    <p class="lead">Verified listings, RERA details on every project, and one local advisor who walks you through site visits, loans and paperwork.</p>
+  </div>
+  <form class="search" id="hsearch" role="search">
+    <div class="seg" role="tablist" aria-label="Buy or rent"><button type="button" class="on" data-hdeal="buy" role="tab" aria-selected="true">Buy</button><button type="button" data-hdeal="rent" role="tab" aria-selected="false">Rent</button></div>
+    <div class="sf"><label for="hcity">Location</label><select id="hcity"><option value="">Anywhere in Tricity</option></select></div>
+    <div class="sf"><label for="htype">Property type</label><select id="htype"><option value="">All types</option><option>Apartment</option><option>Villa</option><option>Plot</option><option>Commercial</option></select></div>
+    <div class="sf"><label for="hbhk">Bedrooms</label><select id="hbhk"><option value="">Any</option><option value="1">1 BHK</option><option value="2">2 BHK</option><option value="3">3 BHK</option><option value="4">4+ BHK</option></select></div>
+    <button class="btn solid" type="submit">Search homes</button>
+  </form>
+  <div class="hart" aria-hidden="true" id="hart"></div>
+</div></header>
+
+<div class="stats wrap">
+  <div><b>1,200+</b><span>Families moved in</span></div>
+  <div><b>48</b><span>RERA projects listed</span></div>
+  <div><b>₹0</b><span>Brokerage for buyers on new projects</span></div>
+  <div><b>4.8★</b><span>Average Google rating</span></div>
+</div>
+
+<section class="band" id="listings"><div class="wrap">
+  <div class="head"><div><span class="eye">Listings</span><h2>Homes, plots and shops <em>available now</em></h2></div><p class="mute" id="count"></p></div>
+  <div class="filters" id="filters">
+    <div class="seg" id="fdeal"><button type="button" data-v="buy" class="on">Buy</button><button type="button" data-v="rent">Rent</button></div>
+    <div class="chips" id="ftype" role="group" aria-label="Property type"></div>
+    <label class="sel"><span>Location</span><select id="fcity"><option value="">All locations</option></select></label>
+    <label class="sel"><span>Bedrooms</span><select id="fbhk"><option value="">Any</option><option value="1">1+</option><option value="2">2+</option><option value="3">3+</option><option value="4">4+</option></select></label>
+    <label class="sel range"><span>Max budget <b id="fbudv"></b></span><input type="range" id="fbud" min="0" max="100" value="100"></label>
+    <label class="sel"><span>Sort</span><select id="fsort"><option value="new">Newest first</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option><option value="psf">Best price per sq ft</option></select></label>
+    <label class="tog"><input type="checkbox" id="fready"> Ready to move</label>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>No homes match these filters. Try a higher budget or another location, or <a href="#contact">tell us what you need</a> and we'll find it.</p>
+</div></section>
+
+<section class="band tint" id="localities"><div class="wrap">
+  <div class="head"><div><span class="eye">Localities</span><h2>Know the area <em>before you visit</em></h2></div><p class="mute">Average prices from our recent deals. Tap a locality to see its homes.</p></div>
+  <div class="locs" id="locs"></div>
+</div></section>
+
+<section class="band" id="emi"><div class="wrap emi">
+  <div>
+    <span class="eye">Home loan</span><h2>What will your <em>monthly EMI</em> be?</h2>
+    <p class="mute">Move the sliders to see your EMI. We work with major banks and can help you compare offers and get pre-approved before you choose a home.</p>
+    <div class="calc">
+      <label>Loan amount <b id="lav"></b><input type="range" id="la" min="500000" max="30000000" step="100000" value="6000000"></label>
+      <label>Interest rate <b id="lrv"></b><input type="range" id="lr" min="6.5" max="12" step="0.05" value="8.5"></label>
+      <label>Tenure <b id="ltv"></b><input type="range" id="lt" min="5" max="30" step="1" value="20"></label>
+    </div>
+  </div>
+  <div class="emiout" aria-live="polite">
+    <span class="mono">Monthly EMI</span><b id="emiv"></b>
+    <div class="donut" id="donut" role="img"></div>
+    <dl><dt><i class="p"></i>Principal</dt><dd id="emip"></dd><dt><i class="i"></i>Total interest</dt><dd id="emii"></dd><dt>Total payable</dt><dd id="emit"></dd></dl>
+    <a class="btn solid" href="#contact" data-msg="I would like help getting a home loan pre-approved.">Get pre-approved</a>
+  </div>
+</div></section>
+
+<section class="band tint" id="sell"><div class="wrap sell">
+  <div>
+    <span class="eye">Sell or rent out</span><h2>List your property <em>in 2 minutes</em></h2>
+    <ul class="ticks"><li>Free price check based on recent deals nearby</li><li>Professional photos and a floor plan</li><li>Only verified, serious buyers and tenants</li><li>Paperwork and registry support until handover</li></ul>
+  </div>
+  <form class="card form" id="sform" novalidate>
+    <div class="two"><div class="f"><label for="sn">Your name</label><input id="sn" autocomplete="name"></div><div class="f"><label for="sp">Phone</label><input id="sp" type="tel" autocomplete="tel"></div></div>
+    <div class="two"><div class="f"><label for="st">Property type</label><select id="st"><option>Apartment</option><option>Villa</option><option>Plot</option><option>Commercial</option></select></div><div class="f"><label for="sl">Location</label><select id="sl"></select></div></div>
+    <div class="two"><div class="f"><label for="sa">Area (sq ft)</label><input id="sa" inputmode="numeric" placeholder="e.g. 1450"></div><div class="f"><label for="sw">I want to</label><select id="sw"><option>Sell</option><option>Rent out</option></select></div></div>
+    <p class="err" id="serr" role="alert" hidden></p>
+    <button class="btn solid" type="submit">Get a free price check</button>
+  </form>
+</div></section>
+
+<section class="band" id="about"><div class="wrap">
+  <div class="head"><div><span class="eye">Why families choose us</span><h2>Local advice, <em>no pressure</em></h2></div></div>
+  <div class="why">
+    <div><b>01</b><h3>Every listing checked</h3><p>We visit each property, confirm ownership papers and show the RERA number for every new project.</p></div>
+    <div><b>02</b><h3>One advisor, start to finish</h3><p>The same person plans your site visits, helps compare loans and sits with you at the registry.</p></div>
+    <div><b>03</b><h3>Honest prices</h3><p>We share what similar homes really sold for nearby, so you never overpay or underprice.</p></div>
+  </div>
+  <div class="revs" id="revs"></div>
+  <div class="team" id="team"></div>
+</div></section>
+
+<section class="band tint" id="contact"><div class="wrap contact">
+  <div>
+    <span class="eye">Contact</span><h2>Talk to an <em>advisor today</em></h2>
+    <p class="mute">Office: SCO 42, Sector 70, Mohali (sample address). Open Monday to Sunday, 10:00 to 19:30.</p>
+    <dl><dt>Phone and WhatsApp</dt><dd>+91 90000 00000 (sample)</dd><dt>Email</dt><dd>hello@tricitynest.example</dd></dl>
+  </div>
+  <form class="card form" id="cform" novalidate>
+    <div class="two"><div class="f"><label for="cn">Your name</label><input id="cn" autocomplete="name"></div><div class="f"><label for="cp">Phone</label><input id="cp" type="tel" autocomplete="tel"></div></div>
+    <div class="f"><label for="cm">What are you looking for?</label><textarea id="cm" rows="3" placeholder="e.g. 3 BHK in Mohali under ₹1.2 Cr, ready to move"></textarea></div>
+    <p class="err" id="cerr" role="alert" hidden></p>
+    <button class="btn solid" type="submit">Request a call back</button>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="fgrid">
+    <div><a class="logo" href="#home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 15 16 5l12 10v12H4z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M12 27v-7h8v7" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>Tricity Nest</a><p class="mute">Buying, renting and selling homes across the Chandigarh Tricity.</p></div>
+    <div><h4>Explore</h4><ul><li><a href="#listings">Buy a home</a></li><li><a href="#listings" data-deal="rent">Rent a home</a></li><li><a href="#sell">Sell or rent out</a></li><li><a href="#emi">EMI calculator</a></li></ul></div>
+    <div><h4>Popular</h4><ul><li><a href="#listings" data-city="Mohali">Homes in Mohali</a></li><li><a href="#listings" data-city="Zirakpur">Flats in Zirakpur</a></li><li><a href="#listings" data-city="New Chandigarh">Villas in New Chandigarh</a></li><li><a href="#listings" data-type="Plot">Plots for sale</a></li></ul></div>
+    <div><h4>Company</h4><ul><li><a href="#about">About us</a></li><li><a href="#contact">Contact</a></li><li><button type="button" class="lnk" data-consent-open>Privacy choices</button></li></ul></div>
+  </div>
+  <div class="fbot"><span>© Tricity Nest Realty · Demo website: names, prices, RERA numbers and reviews are samples · Illustrations drawn in code</span><span>Website by <a href="../index.html">WebArchitects</a></span></div>
+</div></footer>
+
+<!-- property detail -->
+<div class="modal" id="pm" role="dialog" aria-modal="true" aria-labelledby="pmt" hidden><div class="mbox" id="pmbox"></div></div>
+<!-- shortlist and compare -->
+<aside class="drawer" id="drawer" aria-label="Shortlist" hidden><div class="dhead"><h3>Your shortlist</h3><button type="button" class="x" id="dx" aria-label="Close">✕</button></div><div id="dbody"></div></aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="../assets/js/realestate.js?v=1"></script>
+<script src="../assets/js/consent.js?v=21"></script>
+</body>
+</html>
