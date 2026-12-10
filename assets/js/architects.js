@@ -61,35 +61,58 @@ function draw(kind, mode, tint = 0) {
 
 /* ---------- projects ---------- */
 const W = [
- { t: 'Courtyard House', c: 'Residential', k: 'house', tint: 0, loc: 'Sector 8, Chandigarh', yr: 2024, area: '6,200 sq ft', st: 'Completed', d: 'A brick home for three generations, arranged around a shaded courtyard. A deep concrete verandah and a brick jaali screen keep the west sun off the living rooms, so the house stays cool through June with very little air conditioning.', m: [['Exposed brick', 'brick'], ['Fair-faced concrete', 'concrete'], ['Teak', 'wood'], ['Kota stone', 'sand']] },
- { t: 'Fin Office, IT City', c: 'Commercial', k: 'office', tint: 1, loc: 'Sector 82, Mohali', yr: 2023, area: '54,000 sq ft', st: 'Completed', d: 'A five-storey software office where vertical concrete fins shade the glass facade and cut cooling loads by about a third. The ground floor opens into a public plaza with a café and seating under trees.', m: [['Precast fins', 'concrete'], ['Double glazing', 'glass'], ['Brick podium', 'brick']] },
- { t: 'Vault Learning Centre', c: 'Public', k: 'pavilion', tint: 2, loc: 'New Chandigarh', yr: 2025, area: '18,500 sq ft', st: 'Under construction', d: 'Four concrete vaults over open classrooms and a library for a community school. The vaults bring in soft north light, and the colonnade becomes a shaded playground during the monsoon.', m: [['Concrete vaults', 'concrete'], ['Lime plaster', 'plaster'], ['Teak screens', 'wood']] },
- { t: 'Long Roof Farmhouse', c: 'Residential', k: 'farm', tint: 1, loc: 'Mullanpur, Punjab', yr: 2022, area: '4,800 sq ft', st: 'Completed', d: 'A single long roof gathers a weekend home, a lap pool and a mango orchard under one line. Wide eaves and a timber colonnade frame views of the Shivalik hills.', m: [['Clay tile roof', 'dark'], ['Lime plaster', 'plaster'], ['Sal wood', 'wood'], ['Pool', 'water']] },
- { t: 'Library Apartment', c: 'Interiors', k: 'interior', tint: 0, loc: 'Sector 66, Mohali', yr: 2025, area: '2,400 sq ft', st: 'Completed', d: 'An interior renovation for two writers: a floor-to-ceiling library wall, a reading window and warm oak floors turn a standard 3 BHK into a quiet home studio.', m: [['Oak floor', 'wood'], ['Lime wash', 'plaster'], ['Terracotta', 'brick']] },
- { t: 'Kiln Café', c: 'Interiors', k: 'cafe', tint: 2, loc: 'Sector 7, Chandigarh', yr: 2024, area: '1,600 sq ft', st: 'Completed', d: 'A neighbourhood café in an old shop, with reclaimed brick walls, a long concrete counter and low pendant lights that make it feel warm late into the evening.', m: [['Reclaimed brick', 'brick'], ['Polished concrete', 'concrete'], ['Walnut', 'wood']] },
- { t: 'Twin Villas, Panchkula', c: 'Residential', k: 'house', tint: 2, loc: 'Sector 6, Panchkula', yr: 2026, area: '2 × 3,900 sq ft', st: 'In design', d: 'Two homes for two brothers on a shared plot, mirrored around a common garden. Each villa has its own courtyard, a roof terrace and a home office facing the hills.', m: [['Brick', 'brick'], ['White plaster', 'plaster'], ['Glass', 'glass']] },
- { t: 'Shaded Market Hall', c: 'Public', k: 'pavilion', tint: 0, loc: 'Kharar, Punjab', yr: 2023, area: '22,000 sq ft', st: 'Completed', d: 'A covered vegetable market with tall vaults and open sides. Hot air rises through the roof vents, keeping the hall breezy without any fans.', m: [['Concrete', 'concrete'], ['Sandstone floor', 'sand'], ['Brick', 'brick']] }
+ { t: 'Courtyard House', c: 'Residential', k: 'house', tint: 0, loc: 'Sector 8, Chandigarh', yr: 2024, area: '6,200 sq ft', st: 'Completed', d: 'A brick home for three generations, arranged around a shaded courtyard. A deep concrete verandah and a brick jaali screen keep the west sun off the living rooms, so the house stays cool through June with very little air conditioning.', m: [['Exposed brick', 'brick'], ['Fair-faced concrete', 'concrete'], ['Teak', 'wood']] },
+ { t: 'Fin Office, IT City', c: 'Commercial', k: 'office', tint: 1, loc: 'Sector 82, Mohali', yr: 2023, area: '54,000 sq ft', st: 'Completed', d: 'A five-storey software office where 140 slim concrete fins shade the glass and cut cooling loads by about a third. The ground floor opens to a plaza with a café under the trees.', m: [['Precast concrete fins', 'concrete'], ['Double glazing', 'glass'], ['Brick annexe', 'brick']] },
+ { t: 'Vault Learning Centre', c: 'Public', k: 'pavilion', tint: 2, loc: 'New Chandigarh', yr: 2025, area: '18,500 sq ft', st: 'Under construction', d: 'Four concrete vaults over open classrooms and a library for a community school. The vaults bring in soft north light, and the colonnade becomes a shaded playground in the monsoon.', m: [['Concrete vaults', 'concrete'], ['Brick back wall', 'brick'], ['Teak doors', 'wood']] },
+ { t: 'Long Roof Farmhouse', c: 'Residential', k: 'farm', tint: 1, loc: 'Mullanpur, Punjab', yr: 2022, area: '4,800 sq ft', st: 'Completed', d: 'One long roof gathers a weekend home, a lap pool and a mango orchard. Wide eaves and a timber colonnade frame views of the Shivalik hills.', m: [['Clay tile roof', 'dark'], ['Lime plaster', 'plaster'], ['Sal wood', 'wood'], ['Pool', 'water']] },
+ { t: 'Timber Loft Apartment', c: 'Interiors', ph: ['int-loft', 'int-kitchen', 'int-dining'], loc: 'Sector 66, Mohali', yr: 2025, area: '2,400 sq ft', st: 'Completed', d: 'A standard 3 BHK opened up into one bright living, kitchen and dining space under a timber ceiling, with built-in storage and large windows on the garden side.', m: [['Oak', 'wood'], ['White plaster', 'plaster'], ['Quartz worktops', 'concrete']] },
+ { t: 'Twin Villas, Panchkula', c: 'Residential', k: 'villas', tint: 2, loc: 'Sector 6, Panchkula', yr: 2026, area: '2 × 3,900 sq ft', st: 'In design', d: 'Two homes for two brothers on a shared plot, mirrored around a common garden. Each has a courtyard, a roof terrace and a brick jaali screen facing west.', m: [['Brick', 'brick'], ['White plaster', 'plaster'], ['Glass', 'glass']] },
+ { t: 'Garden Café', c: 'Interiors', ph: ['int-cafe', 'int-restaurant'], loc: 'Sector 7, Chandigarh', yr: 2024, area: '1,600 sq ft', st: 'Completed', d: 'A café built around existing trees, with warm low lighting, timber tables and a glass wall onto a leafy courtyard, so it feels like dining in a garden after dark.', m: [['Reclaimed timber', 'wood'], ['Patterned tiles', 'sand'], ['Glass', 'glass']] },
+ { t: 'Shaded Market Hall', c: 'Public', k: 'market', tint: 0, loc: 'Kharar, Punjab', yr: 2023, area: '22,000 sq ft', st: 'Completed', d: 'A covered vegetable market under three tall concrete vaults with open sides. Hot air rises through the vaults, keeping the hall breezy without fans.', m: [['Concrete', 'concrete'], ['Sandstone floor', 'sand'], ['Brick', 'brick']] }
 ];
 const CATS = ['All', 'Residential', 'Commercial', 'Interiors', 'Public'];
 let cat = 'All';
+const IMG = '../assets/img/arch/';
+const shots = {};
+const cardImg = (w, i) => w.ph ? `<img src="${IMG}${w.ph[0]}-s.webp" alt="${esc(w.t)}" loading="lazy" width="800" height="533">` : `<img data-shot="${w.k}" data-i="${i}" alt="3D view of ${esc(w.t)}" width="800" height="600" ${shots[w.k] ? `src="${shots[w.k]}"` : ''}>`;
 function drawWorks() {
  $('#wf').innerHTML = CATS.map(c => `<button type="button" class="chip" data-cat="${c}" aria-pressed="${c === cat}">${c}</button>`).join('');
- $('#works').innerHTML = W.map((w, i) => [w, i]).filter(([w]) => cat === 'All' || w.c === cat).map(([w, i]) => `<button type="button" class="wk" data-w="${i}" aria-label="${esc(w.t)}, ${w.c}, ${w.yr}"><div class="wimg">${draw(w.k, 'render', w.tint)}<div class="sk">${draw(w.k, 'sketch', w.tint)}</div></div><div class="wmeta"><div><h3>${esc(w.t)}</h3><span class="mute">${esc(w.loc)} · ${w.c}</span></div><span class="yr">${w.yr}</span></div></button>`).join('');
+ $('#works').innerHTML = W.map((w, i) => [w, i]).filter(([w]) => cat === 'All' || w.c === cat).map(([w, i]) => `<button type="button" class="wk" data-w="${i}" aria-label="${esc(w.t)}, ${w.c}, ${w.yr}"><div class="wimg${w.ph ? ' photo' : ''}">${cardImg(w, i)}<span class="wtag">${w.ph ? 'Photo' : '3D model'}</span></div><div class="wmeta"><div><h3>${esc(w.t)}</h3><span class="mute">${esc(w.loc)} · ${w.c}</span></div><span class="yr">${w.yr}</span></div></button>`).join('');
+ fillShots();
 }
+/* render 3D stills one at a time, only when cards come near the screen */
+let shotQ = Promise.resolve();
+const shotIO = 'IntersectionObserver' in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { shotIO.unobserve(e.target); queueShot(e.target) } }), { rootMargin: '300px' }) : null;
+function queueShot(img) {
+ const k = img.dataset.shot, w = W[+img.dataset.i];
+ if (shots[k]) { img.src = shots[k]; return }
+ if (!window.Arch3D) { img.replaceWith(Object.assign(document.createElement('div'), { className: 'svgfb', innerHTML: draw(k === 'villas' ? 'house' : k === 'market' ? 'pavilion' : k, 'render', w.tint) })); return }
+ shotQ = shotQ.then(() => Arch3D.snapshot(k, 960, 720, { theta: [.65, .5, .75, .6, .45, .7][Arch3D.kinds.indexOf(k)] })).then(u => { shots[k] = u; $$(`img[data-shot="${k}"]`).forEach(x => x.src = u) }).catch(() => {});
+}
+const fillShots = () => $$('img[data-shot]').forEach(img => shots[img.dataset.shot] ? img.src = shots[img.dataset.shot] : shotIO ? shotIO.observe(img) : queueShot(img));
 $('#wf').onclick = e => { const b = e.target.closest('[data-cat]'); if (b) { cat = b.dataset.cat; drawWorks() } };
 
-/* project detail with sketch-to-render slider */
+/* project detail: live 3D model, or photos for interiors */
+let viewer = null;
+const controls = (id) => `<div class="v3c" id="${id}"><div class="seg" role="group" aria-label="View"><button type="button" data-mode="render" aria-pressed="true">Textured</button><button type="button" data-mode="model" aria-pressed="false">White model</button></div><label class="sunr"><span>☀ <b data-hr>15:30</b></span><input type="range" min="6.5" max="18.5" step=".25" value="15.5" data-sun aria-label="Time of day"></label><span class="hint">Drag to rotate${'ontouchstart' in window ? ', pinch to zoom' : ', scroll to zoom'}</span></div>`;
+function wireControls(box, v) {
+ box.addEventListener('click', e => { const b = e.target.closest('[data-mode]'); if (b) { v.mode(b.dataset.mode); box.querySelectorAll('[data-mode]').forEach(x => x.setAttribute('aria-pressed', x === b)) } });
+ const r = box.querySelector('[data-sun]'), hr = box.querySelector('[data-hr]');
+ r.addEventListener('input', () => { const h = +r.value; v.sun(h); hr.textContent = `${Math.floor(h)}:${String(Math.round(h % 1 * 60)).padStart(2, '0')}` });
+}
 function openW(i) {
  const w = W[i];
- $('#wmbox').innerHTML = `<button type="button" class="x" data-close aria-label="Close">✕</button>
- <div class="ba" id="ba"><div class="before">${draw(w.k, 'sketch', w.tint)}</div><div class="after">${draw(w.k, 'render', w.tint)}</div><span class="tagl">Sketch</span><span class="tagr">Built</span><div class="hand"></div><input type="range" min="0" max="100" value="50" aria-label="Compare the sketch with the finished building"></div>
- <div class="mgrid"><div><span class="eye">${w.c} · ${w.yr}</span><h2 id="wmt">${esc(w.t)}</h2><p>${esc(w.d)}</p><div class="mats">${w.m.map(([n, k]) => `<span><i style="background:${MAT[k]}"></i>${esc(n)}</span>`).join('')}</div></div>
- <dl class="facts"><div><dt>Location</dt><dd>${esc(w.loc)}</dd></div><div><dt>Built-up area</dt><dd>${w.area}</dd></div><div><dt>Status</dt><dd>${w.st}</dd></div><div><dt>Year</dt><dd>${w.yr}</dd></div><div><dt>Scope</dt><dd>Architecture${w.c === 'Interiors' ? ', interiors' : ', landscape, supervision'}</dd></div><div style="border:0;padding-top:20px"><a class="btn dark" href="#contact" data-close data-msg="I liked your ${esc(w.t)} project and would like to discuss something similar.">Start a similar project</a></div></dl></div>`;
+ const media = w.ph ? `<div class="gal"><img id="galimg" src="${IMG}${w.ph[0]}-l.webp" alt="${esc(w.t)}"></div><div class="gthumbs">${w.ph.map((p, j) => `<button type="button" data-ph="${p}" aria-current="${!j}" aria-label="Photo ${j + 1}"><img src="${IMG}${p}-s.webp" alt=""></button>`).join('')}</div>`
+  : window.Arch3D ? `<div class="v3" id="v3m"></div>${controls('v3mc')}` : `<div class="gal">${draw(w.k === 'villas' ? 'house' : w.k === 'market' ? 'pavilion' : w.k, 'render', w.tint)}</div>`;
+ $('#wmbox').innerHTML = `<button type="button" class="x" data-close aria-label="Close">✕</button>${media}
+ <div class="mgrid"><div><span class="eye">${w.c} · ${w.yr}</span><h2 id="wmt">${esc(w.t)}</h2><p>${esc(w.d)}</p><div class="mats">${w.m.map(([n, k]) => `<span><i style="background:${MAT[k] || '#ccc'}"></i>${esc(n)}</span>`).join('')}</div></div>
+ <dl class="facts"><div><dt>Location</dt><dd>${esc(w.loc)}</dd></div><div><dt>Built-up area</dt><dd>${w.area}</dd></div><div><dt>Status</dt><dd>${w.st}</dd></div><div><dt>Year</dt><dd>${w.yr}</dd></div><div><dt>Scope</dt><dd>${w.c === 'Interiors' ? 'Interiors, furniture, lighting' : 'Architecture, landscape, supervision'}</dd></div><div style="border:0;padding-top:20px"><a class="btn dark" href="#contact" data-close data-msg="I liked your ${esc(w.t)} project and would like to discuss something similar.">Start a similar project</a></div></dl></div>`;
  $('#wm').hidden = false; document.body.style.overflow = 'hidden';
- const ba = $('#ba'), r = ba.querySelector('input'); r.oninput = () => ba.style.setProperty('--p', r.value + '%');
+ if (!w.ph && window.Arch3D) { viewer = Arch3D.mount($('#v3m'), w.k, { zoom: true }); wireControls($('#v3mc'), viewer) }
  $('#wmbox .x').focus();
 }
-const closeW = () => { $('#wm').hidden = true; document.body.style.overflow = '' };
+document.addEventListener('click', e => { const t = e.target.closest('[data-ph]'); if (t) { $('#galimg').src = IMG + t.dataset.ph + '-l.webp'; $$('[data-ph]').forEach(b => b.setAttribute('aria-current', b === t)) } });
+const closeW = () => { $('#wm').hidden = true; document.body.style.overflow = ''; if (viewer) { viewer.dispose(); viewer = null } };
 $('#works').addEventListener('click', e => { const b = e.target.closest('[data-w]'); if (b) openW(+b.dataset.w) });
 document.addEventListener('click', e => {
  const m = e.target.closest('[data-msg]'); if (m) $('#cm').value = m.dataset.msg;
@@ -146,8 +169,14 @@ const face = (h, c) => `<svg viewBox="0 0 160 200" aria-hidden="true"><rect widt
 $('#team').innerHTML = [['Ar. Meera Sandhu', 'Founding principal', '#a5532e', '#e3d6c3'], ['Ar. Kabir Malhotra', 'Partner, architecture', '#2b2a27', '#d8d3c8'], ['Ishita Rao', 'Lead, interiors', '#6f8f62', '#e9e1d2'], ['Er. Harjeet Gill', 'Site and execution', '#7f9aa3', '#dcd6cb']].map(([n, r, h, c]) => `<div class="mem"><div class="pt">${face(h, c)}</div><b>${n}</b><span>${r}</span></div>`).join('');
 $('#press').innerHTML = [['Award 2025', 'Courtyard House, best residence in North India (sample)'], ['Featured', 'Fin Office in a national design magazine (sample)'], ['Talk', 'Building for the Punjab climate, Chandigarh College of Architecture (sample)'], ['Green rating', 'Vault Learning Centre, 5-star energy target (sample)']].map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join('');
 
-/* ---------- hero line drawing ---------- */
+/* ---------- hero: live 3D model (line drawing if WebGL is unavailable) ---------- */
 (() => {
+ if (window.Arch3D) {
+  $('#hdraw').classList.add('is3d');
+  $('#hdraw').innerHTML = `<div class="v3" id="v3h"></div>${controls('v3hc')}<span class="v3cap">Courtyard House · live 3D model</span>`;
+  const v = Arch3D.mount($('#v3h'), 'house', { auto: true, theta: .55 }); wireControls($('#v3hc'), v);
+  return;
+ }
  const svg = draw('house', 'sketch', 0);
  $('#hdraw').innerHTML = svg.replace(/<(rect|polygon|path|line|circle)([^>]*?)stroke="#2b2a27"/g, '<$1$2class="ln" stroke="#2b2a27"').replace(/<text /g, '<text class="fl" ');
  $$('#hdraw .ln').forEach((el, i) => { let l = 600; try { l = Math.ceil(el.getTotalLength()) } catch (e) {} el.style.setProperty('--l', l); el.style.animationDelay = (i * .04).toFixed(2) + 's' });
