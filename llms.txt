@@ -1,0 +1,47 @@
+# WebArchitects
+
+> WebArchitects is a web design, digital marketing and GST billing software studio in Mohali (Chandigarh Tricity), Punjab, India. One studio and one point of contact for a business's website, marketing, WhatsApp and billing. Serves Mohali, Chandigarh, Panchkula and businesses across India.
+
+- Website: https://webarchitects.online/
+- Phone and WhatsApp: +91 81276 80316 (https://wa.me/918127680316)
+- Email: webarchitects30@gmail.com
+- Instagram: https://www.instagram.com/webarchitects_30/
+- Hours: Monday to Saturday, 10:00 to 19:00 IST
+- Languages: English and Hindi
+- Pricing: a fixed written quote after a free call. Payment is an advance to start and the rest before handover, by UPI or bank transfer.
+
+## Services
+
+- Websites: business websites, Hindi and English versions, landing pages, booking sites, restaurant QR menus, real estate sites with listings, architect portfolios, SEO-ready structure, hosting, domain and email.
+- Online stores: product catalogue, mobile checkout, UPI, card and net banking payments through Razorpay, cash on delivery, courier booking, GST invoices.
+- Mobile apps: Android apps on Google Play and installable web apps that also work on iPhone, with an admin panel.
+- Digital marketing: Instagram and Facebook management, Google Business Profile, local SEO, Google and Meta ads, monthly reports.
+- WhatsApp automation: WhatsApp Business setup, automatic replies, order and payment reminders, official WhatsApp Business API, chatbots.
+- Branding and design: logos, brand colours and fonts, visiting cards, bill designs, social media templates, signboards.
+- GST billing software: GST invoices on print or WhatsApp, stock tracking, customer dues, counter billing (POS), owner dashboard, reports.
+- Management software: schools and coaching, clinics, gyms, CRM, staff attendance, restaurant KOT.
+- Website care plans (AMC): hosting, daily backups, security updates, SSL, uptime monitoring and small monthly changes, including for sites built by others.
+
+## Key facts
+
+- A starter website (3 to 5 pages) takes 1 to 2 weeks. Online stores and billing software take 3 to 8 weeks.
+- Clients own their domain, hosting account, code and data. No lock-in.
+- Every enquiry gets a reply within one working day. The first call and quote are free.
+
+## Pages
+
+- [Home](https://webarchitects.online/): services, live demo websites, industries, packages and FAQ
+- [Pricing](https://webarchitects.online/pricing.html): packages and how quotes are worked out
+- [About](https://webarchitects.online/about.html): who we are and how we work
+- [Contact](https://webarchitects.online/contact.html): phone, WhatsApp, email and business details
+
+## Live demo websites
+
+Sample sites with made-up businesses, to show what we build:
+
+- Jewellery online store with live gold-rate pricing: https://webarchitects.online/demos/jewellery.html
+- Restaurant with online ordering and table booking: https://webarchitects.online/demos/restaurant.html
+- Real estate site with search, compare and site-visit booking: https://webarchitects.online/demos/realestate.html
+- Architects portfolio with live 3D building models: https://webarchitects.online/demos/architects.html
+- Hospital site with booking, patient portal and admin dashboard: https://webarchitects.online/demos/hospital.html
+- Billing software for a boutique: https://webarchitects.online/demos/billing.html
