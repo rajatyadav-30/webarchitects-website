@@ -39,6 +39,7 @@
 
 Sample sites with made-up businesses, to show what we build:
 
+- Heritage hotel website with direct booking (no OTA commission): https://webarchitects.online/demos/hotel.html
 - Jewellery online store with live gold-rate pricing: https://webarchitects.online/demos/jewellery.html
 - Restaurant with online ordering and table booking: https://webarchitects.online/demos/restaurant.html
 - Real estate site with search, compare and site-visit booking: https://webarchitects.online/demos/realestate.html
