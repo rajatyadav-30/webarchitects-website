@@ -11,28 +11,28 @@
 
   const ROOMS = [
     { id: 'heritage', name: 'Heritage Room', type: 'room', img: 'room-heritage', price: 5800, size: 280, max: 2, bed: 'King bed', view: 'Courtyard view', left: 4,
-      desc: 'Warm teak furniture, a carved headboard and soft lamplight. Quiet, cosy and right above the inner courtyard.',
+      desc: 'A comfortable room with teak furniture and a carved headboard, overlooking the inner courtyard.',
       amen: ['Free breakfast', 'Air conditioning', 'Rain shower', 'Smart TV', 'Free Wi-Fi', 'Tea & coffee'] },
     { id: 'classic', name: 'Classic Jharokha Room', type: 'room', img: 'room-classic', price: 6900, size: 320, max: 2, bed: 'King bed', view: 'Old city view', left: 3,
-      desc: 'Sit in your own carved window seat and watch the old city. Linen in sand and cream, with brass details.',
+      desc: 'A spacious room with a traditional carved window seat (jharokha) and views of the old city.',
       amen: ['Free breakfast', 'Jharokha window seat', 'Bathtub', 'Minibar', 'Free Wi-Fi', 'Daily housekeeping'] },
     { id: 'twin', name: 'Deluxe Twin Room', type: 'room family', img: 'room-twin', price: 7400, size: 360, max: 3, bed: 'Two queen beds', view: 'Garden view', left: 5,
-      desc: 'Two queen beds and a sitting corner. Good for friends, or a family with one child.',
+      desc: 'Two queen beds and a seating area. Suitable for friends travelling together or a family with one child.',
       amen: ['Free breakfast', 'Two queen beds', 'Sofa corner', 'Rain shower', 'Free Wi-Fi', 'Extra bed on request'] },
     { id: 'garden', name: 'Garden Haveli Room', type: 'room', img: 'room-garden', price: 6200, size: 300, max: 2, bed: 'Queen bed', view: 'Garden & pool', left: 2,
-      desc: 'A ground-floor room that opens onto the garden. Pets welcome in this room.',
+      desc: 'A ground-floor room with direct access to the garden. Small pets are allowed in this room.',
       amen: ['Free breakfast', 'Garden sit-out', 'Pet friendly', 'Rain shower', 'Free Wi-Fi', 'Tea & coffee'] },
     { id: 'lake', name: 'Lake View Suite', type: 'suite', img: 'room-suite', price: 11500, size: 520, max: 3, bed: 'King bed', view: 'Lake Pichola view', left: 2,
-      desc: 'Lake views from your bed. A separate lounge, a sculpted headboard and a deep soaking tub.',
+      desc: 'A suite with lake views, a separate living area and a bathtub.',
       amen: ['Free breakfast', 'Lake view', 'Separate lounge', 'Soaking tub', 'Evening snacks', 'Butler on call'] },
     { id: 'royal', name: 'Royal Jharokha Suite', type: 'suite family', img: 'room-royal', price: 16800, size: 780, max: 4, bed: 'King bed + sofa bed', view: 'Lake & palace view', left: 1,
-      desc: 'Our largest suite, with a private terrace for sunset over the palace. Sleeps a family of four.',
+      desc: 'Our largest suite, with a private terrace overlooking the lake and City Palace. Suitable for a family of four.',
       amen: ['Free breakfast', 'Private terrace', 'Living room', 'Bathtub & shower', 'Airport pickup included', 'Butler service'] }
   ];
   const PROMOS = {
-    DIRECT10: { label: 'DIRECT10: 10% off', calc: (sub) => sub * 0.10 },
-    STAY3: { label: 'STAY3: half of the 3rd night free', calc: (sub, n, rate) => n >= 3 ? rate * 0.5 : 0, need: n => n >= 3 ? '' : 'STAY3 needs a stay of 3 nights or more.' },
-    LOVE: { label: 'LOVE: honeymoon package', calc: () => 0, perk: 'Flower decoration, cake and sunset boat ride included' }
+    DIRECT10: { label: 'DIRECT10: 10% discount', calc: (sub) => sub * 0.10 },
+    STAY3: { label: 'STAY3: 50% off the third night', calc: (sub, n, rate) => n >= 3 ? rate * 0.5 : 0, need: n => n >= 3 ? '' : 'STAY3 applies to stays of three nights or more.' },
+    LOVE: { label: 'LOVE: Honeymoon package', calc: () => 0, perk: 'Room decoration, cake and sunset boat ride' }
   };
 
   /* ---------- helpers ---------- */
@@ -46,6 +46,19 @@
   const phoneOk = v => /^[+]?[0-9 ]{10,15}$/.test(v.trim()) && v.replace(/\D/g, '').length >= 10;
   const emailOk = v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim());
   const showErr = (el, msg) => { el.textContent = msg; el.hidden = !msg; };
+
+  /* consent box on each form: added here in "manual" mode so missing-field errors show first,
+     then consent.js asks for the tick before anything is sent */
+  let ck = 0;
+  ['#st2', '#tableForm', '#pickForm', '#contactForm', '#newsForm'].forEach(sel => {
+    const f = $(sel); if (!f) return;
+    f.dataset.consent = 'manual';
+    const id = 'hc-ok-' + (++ck), w = document.createElement('div');
+    w.className = 'wac-check';
+    w.innerHTML = `<label for="${id}"><input type="checkbox" id="${id}" name="consent" value="yes" data-consent-box> <span>I agree to the use of these details for this request. <small>(Demo: nothing is sent anywhere. Details stay in this browser.)</small></span></label><p class="wac-err" role="alert" hidden>Please tick the box to agree before sending.</p>`;
+    const anchor = f.querySelector('.row2') || f.querySelector('[type=submit]');
+    anchor && anchor.parentElement === f ? f.insertBefore(w, anchor) : f.appendChild(w);
+  });
 
   const today = iso(new Date());
   const state = { in: addDays(today, 7), out: addDays(today, 9), ad: 2, ch: 0, promo: '', room: 'heritage', pickup: false };
@@ -79,18 +92,18 @@
     e.preventDefault();
     const err = $('#sErr');
     if (!sIn.value || !sOut.value) return showErr(err, 'Please choose check-in and check-out dates.');
-    if (sIn.value < today) return showErr(err, 'Check-in can’t be in the past.');
+    if (sIn.value < today) return showErr(err, 'Check-in date cannot be in the past.');
     const n = nights(sIn.value, sOut.value);
     if (n < 1) return showErr(err, 'Check-out must be after check-in.');
     if (n > 30) return showErr(err, 'For stays over 30 nights, please message us on WhatsApp.');
     const code = $('#sPromo').value.trim().toUpperCase();
-    if (code && !PROMOS[code]) return showErr(err, `“${code}” isn’t a valid code. Try DIRECT10, STAY3 or LOVE.`);
+    if (code && !PROMOS[code]) return showErr(err, `“${code}” is not a valid code. Available codes: DIRECT10, STAY3, LOVE.`);
     showErr(err, '');
     Object.assign(state, { in: sIn.value, out: sOut.value, ad: +$('#sAd').value, ch: +$('#sCh').value, promo: code });
     state.searched = true;
     drawRooms();
     $('#rooms').scrollIntoView({ behavior: 'smooth' });
-    toast(`${n} night${n > 1 ? 's' : ''} · showing rooms for ${state.ad + state.ch} guest${state.ad + state.ch > 1 ? 's' : ''}`);
+    toast(`Showing rooms for ${n} night${n > 1 ? 's' : ''}, ${state.ad + state.ch} guest${state.ad + state.ch > 1 ? 's' : ''}`);
   });
 
   /* ---------- rooms ---------- */
@@ -99,8 +112,8 @@
     const n = nights(state.in, state.out), guests = state.ad + state.ch;
     const list = ROOMS.filter(r => roomFilter === 'all' || r.type.split(' ').includes(roomFilter));
     $('#stayLine').innerHTML = state.searched
-      ? `Showing prices for <b>${nice(state.in)} → ${nice(state.out)}</b> · ${n} night${n > 1 ? 's' : ''} · ${guests} guest${guests > 1 ? 's' : ''}. <button type="button" class="chip" id="changeDates">Change dates</button>`
-      : 'Prices are per night, before taxes. Pick your dates above to see the total for your stay.';
+      ? `Prices for <b>${nice(state.in)} → ${nice(state.out)}</b> · ${n} night${n > 1 ? 's' : ''} · ${guests} guest${guests > 1 ? 's' : ''}. <button type="button" class="chip" id="changeDates">Change dates</button>`
+      : 'Prices are per night, excluding taxes. Select your dates above to see the total for your stay.';
     const cd = $('#changeDates'); if (cd) cd.addEventListener('click', () => { $('#home').scrollIntoView({ behavior: 'smooth' }); setTimeout(() => sIn.focus(), 500); });
     $('#roomGrid').innerHTML = list.length ? list.map(r => {
       const fits = guests <= r.max;
@@ -112,7 +125,7 @@
           <ul>${r.amen.slice(0, 3).map(a => `<li>${esc(a)}</li>`).join('')}</ul>
           <div class="price"><span class="ota" title="Price on travel sites">${inr(r.price * OTA)}</span><b>${inr(r.price)}</b><small>/ night</small>
             ${state.searched && fits ? `<span class="tot">${inr(r.price * n)} for ${n} night${n > 1 ? 's' : ''} + taxes</span>` : ''}
-            ${!fits ? `<span class="tot" style="color:var(--err)">Fits up to ${r.max} guests</span>` : ''}</div>
+            ${!fits ? `<span class="tot" style="color:var(--err)">Maximum ${r.max} guests</span>` : ''}</div>
           <div class="acts"><button class="btn line" type="button" data-view="${r.id}">Details</button><button class="btn solid" type="button" data-bookroom="${r.id}" ${fits ? '' : 'disabled aria-disabled="true"'}>Book now</button></div>
         </div></article>`;
     }).join('') : '<p class="empty">No rooms match this filter.</p>';
@@ -197,15 +210,15 @@
       ${q.payDisc ? `<div class="l disc"><span>Pay-now discount (5%)</span><span>− ${inr(q.payDisc)}</span></div>` : ''}
       <div class="l disc"><span>Breakfast for all guests</span><span>Included</span></div>
       <div class="l tot"><span>Total</span><span>${inr(q.total)}</span></div>
-      <p class="save">You save about ${inr(q.otaSave)} compared with booking on a travel site.</p>`;
+      <p class="save">You save approximately ${inr(q.otaSave)} compared with travel booking sites.</p>`;
   };
   const validStay = () => {
     const n = nights(state.in, state.out), r = ROOMS.find(x => x.id === state.room);
     if (!state.in || !state.out) return 'Please choose your dates.';
-    if (state.in < today) return 'Check-in can’t be in the past.';
+    if (state.in < today) return 'Check-in date cannot be in the past.';
     if (n < 1) return 'Check-out must be after check-in.';
     if (n > 30) return 'For stays over 30 nights, please message us on WhatsApp.';
-    if (state.ad + state.ch > r.max) return `${r.name} fits up to ${r.max} guests. Pick a larger room or fewer guests.`;
+    if (state.ad + state.ch > r.max) return `The ${r.name} allows a maximum of ${r.max} guests. Please choose a larger room or reduce the number of guests.`;
     return '';
   };
   const promoMsg = () => {
@@ -213,7 +226,7 @@
     el.className = 'promomsg';
     if (!code) { el.textContent = ''; return; }
     const p = PROMOS[code];
-    if (!p) { el.textContent = `“${code}” isn’t a valid code.`; el.classList.add('bad'); return; }
+    if (!p) { el.textContent = `“${code}” is not a valid code.`; el.classList.add('bad'); return; }
     const need = p.need && p.need(nights(state.in, state.out));
     el.textContent = need || `${p.label} applied.`; el.classList.add(need ? 'bad' : 'ok');
   };
@@ -286,7 +299,7 @@
     a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' }));
     a.download = `amaraya-${lastBooking.ref}.ics`; document.body.appendChild(a); a.click();
     setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 500);
-    toast('Calendar file downloaded');
+    toast('Calendar file downloaded.');
   });
   $('#printBk').addEventListener('click', () => print());
 
@@ -296,7 +309,7 @@
     state.promo = code; $('#sPromo').value = code;
     try { navigator.clipboard.writeText(code).catch(() => {}); } catch (e) { /* clipboard not available */ }
     b.textContent = 'Copied ✓'; setTimeout(() => { b.textContent = 'Copy code'; }, 1800);
-    toast(`${code} copied and added to your search`);
+    toast(`Code ${code} copied and applied to your search.`);
   }));
 
   /* ---------- table reservation ---------- */
@@ -311,7 +324,7 @@
     const msg = !dt || dt < today ? 'Please choose today or a later date.' : name.length < 2 ? 'Please enter your name.' : !phoneOk(ph) ? 'Please enter a valid 10-digit mobile number.' : '';
     showErr($('#tErr'), msg); if (msg) return;
     const txt = `Table for ${$('#tGuests').value} on ${nice(dt)} at ${$('#tTime').value}, ${$('#tSeat').value}.`;
-    $('#tDoneTxt').textContent = `Thank you, ${name}. ${txt} We’ll confirm on ${ph.trim()}.`;
+    $('#tDoneTxt').textContent = `Thank you, ${name}. Your request: ${txt} We will confirm by phone on ${ph.trim()}.`;
     $('#tWa').href = `https://wa.me/${WA}?text=${encodeURIComponent('Table reservation (Amaraya Haveli demo): ' + name + ', ' + ph.trim() + '. ' + txt)}`;
     $('#tableForm').hidden = true; $('#tDone').hidden = false; $('#tWa').focus();
   });
@@ -330,7 +343,7 @@
     const [from, cost] = $('#pFrom').value.split('|');
     const no = $('#pNo').value.trim();
     const txt = `Pickup from ${from} on ${nice(dt)} at ${tm}${no ? ' (' + no + ')' : ''}. Fare ${inr(+cost)}.`;
-    $('#pDoneTxt').textContent = `Done, ${name}. ${txt} The driver will call ${ph.trim()} on arrival.`;
+    $('#pDoneTxt').textContent = `Thank you, ${name}. Your request: ${txt} The driver will call you on ${ph.trim()}.`;
     $('#pWa').href = `https://wa.me/${WA}?text=${encodeURIComponent('Pickup request (Amaraya Haveli demo): ' + name + ', ' + ph.trim() + '. ' + txt)}`;
     $('#pickForm').hidden = true; $('#pDone').hidden = false; $('#pWa').focus();
   });
@@ -342,22 +355,22 @@
     const msg = name.length < 2 ? 'Please enter your name.' : !phoneOk(ph) ? 'Please enter a valid 10-digit mobile number.' : em && !emailOk(em) ? 'Please check your email address.' : m.length < 5 ? 'Please write a short message.' : '';
     showErr($('#cErr'), msg); if (msg) return;
     e.target.reset();
-    toast(`Thanks ${name}, we’ll reply within 2 hours.`);
+    toast(`Thank you, ${name}. We will get back to you within 2 hours.`);
   });
   $('#newsForm').addEventListener('submit', e => {
     e.preventDefault();
     const em = $('#nEmail').value.trim();
     if (!emailOk(em)) return showErr($('#nErr'), 'Please enter a valid email.');
-    showErr($('#nErr'), ''); e.target.reset(); toast('You’re on the list. Offers once a month.');
+    showErr($('#nErr'), ''); e.target.reset(); toast('Thank you for subscribing. We send one email a month.');
   });
 
   /* ---------- gallery + lightbox ---------- */
   const GAL = [
-    ['hero', 'pool', 'Rooftop pool at sunset'], ['room-suite', 'rooms', 'Lake View Suite'], ['courtyard', 'haveli', 'The water courtyard'],
+    ['hero', 'pool', 'Rooftop pool'], ['room-suite', 'rooms', 'Lake View Suite'], ['courtyard', 'haveli', 'Courtyard'],
     ['room-heritage', 'rooms', 'Heritage Room'], ['fresco', 'haveli', 'Hand-painted frescoes'], ['pool', 'pool', 'Pool terrace'],
-    ['room-royal', 'rooms', 'Royal Jharokha Suite'], ['exterior', 'haveli', 'The haveli at sunrise'], ['lounge', 'rooms', 'Suite lounge'],
-    ['door', 'haveli', 'Original carved doors'], ['dine', 'pool', 'Jharokha restaurant'], ['room-classic', 'rooms', 'Classic Jharokha Room'],
-    ['arches', 'haveli', 'Stepwell courtyard'], ['window', 'rooms', 'Morning light'], ['lawn', 'haveli', 'The front lawns']
+    ['room-royal', 'rooms', 'Royal Jharokha Suite'], ['exterior', 'haveli', 'Hotel exterior'], ['lounge', 'rooms', 'Suite living area'],
+    ['door', 'haveli', 'Original carved door'], ['dine', 'pool', 'Jharokha Restaurant'], ['room-classic', 'rooms', 'Classic Jharokha Room'],
+    ['arches', 'haveli', 'Old courtyard'], ['window', 'rooms', 'Room interior'], ['lawn', 'haveli', 'Front lawn']
   ];
   const src = (k, s) => k === 'dine' ? `${IMG}1776763255189-3c8237aec808-${s}.webp` : `${IMG}hotel-${k}-${s}.webp`;
   let galList = GAL, lbI = 0;
@@ -384,10 +397,10 @@
 
   /* ---------- reviews ---------- */
   const REV = [
-    ['The jharokha room was like sleeping inside a painting. Staff remembered our names from day one, and the rooftop dinner was the best meal of our Rajasthan trip.', 'Ananya & Rohit', 'Bengaluru · Honeymoon, Nov 2026'],
-    ['We booked direct after comparing with a travel site. It was cheaper, breakfast was included, and they gave us a free late checkout.', 'Gurpreet Singh', 'Chandigarh · Family trip, Oct 2026'],
-    ['A real haveli, not a themed hotel. The heritage walk with the in-house historian was the highlight. Five minutes from City Palace.', 'Claire M.', 'London · Solo traveller, Sep 2026'],
-    ['Airport pickup was on time, the pool view at sunset is unreal, and the Lake View Suite was spotless. We are coming back for Diwali.', 'Mehta family', 'Ahmedabad · Family of four, Aug 2026']
+    ['Beautiful room with a carved window seat and very attentive staff. The food at the restaurant was excellent. A great base for exploring Udaipur.', 'Ananya & Rohit', 'Bengaluru · Couple, Nov 2026'],
+    ['We booked directly on the website after comparing prices. It was cheaper than the travel sites, breakfast was included and we got a late check-out.', 'Gurpreet Singh', 'Chandigarh · Family, Oct 2026'],
+    ['A genuine heritage property in a very convenient location, close to City Palace. The guided heritage walk was the highlight of my stay.', 'Claire M.', 'London · Solo traveller, Sep 2026'],
+    ['Airport pickup was on time, the Lake View Suite was very clean and the rooftop pool has a lovely view. We would happily stay again.', 'Mehta family', 'Ahmedabad · Family, Aug 2026']
   ];
   let rI = 0, rTimer;
   const drawRev = () => {
