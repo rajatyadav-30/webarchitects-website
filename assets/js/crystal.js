@@ -7,14 +7,14 @@ const playLoop=()=>{
  const im=new Image();im.className='loop';im.alt='';im.decoding='async';im.setAttribute('aria-hidden','true');
  const wrap=document.createElement('div');wrap.className='dustwrap';wrap.setAttribute('aria-hidden','true');
  for(let i=0;i<14;i++){const d=document.createElement('i');d.style.left=(5+Math.random()*90)+'%';d.style.top=(35+Math.random()*55)+'%';d.style.animationDelay=(-Math.random()*9)+'s';d.style.animationDuration=(8+Math.random()*5)+'s';const z=2+Math.random()*2.5;d.style.width=d.style.height=z+'px';wrap.appendChild(d)}
- const still=new Image();still.className='loop';still.alt='';still.setAttribute('aria-hidden','true');still.src='assets/crystal/f000.webp';
+ const still=new Image();still.className='loop';still.alt='';still.setAttribute('aria-hidden','true');still.src='assets/crystal/f000.webp?v=3';
  box.append(still,wrap);
  new IntersectionObserver(e=>document.documentElement.classList.toggle('hero-off',!e[0].isIntersecting)).observe(box);still.decode().catch(()=>{}).then(()=>box.classList.add('live','frames'));
  /* the moving loop is a large file: fetch it only after the page has loaded, and skip it on slow or metered connections and for reduced motion (the still frame stays) */
  const cn=navigator.connection||{};
  if(cn.saveData||/(^|-)(2g|3g)$/.test(cn.effectiveType||'')||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
  const later=f=>document.readyState==='complete'?setTimeout(f,400):addEventListener('load',()=>setTimeout(f,400),{once:true});
- later(()=>{im.src='assets/crystal/loop.webp?v=2';im.decode().catch(()=>{}).then(()=>{box.insertBefore(im,still.nextSibling);requestAnimationFrame(()=>{im.classList.add('on');setTimeout(()=>still.remove(),900)})})});
+ later(()=>{im.src='assets/crystal/loop.webp?v=3';im.decode().catch(()=>{}).then(()=>{box.insertBefore(im,still.nextSibling);requestAnimationFrame(()=>{im.classList.add('on');setTimeout(()=>still.remove(),900)})})});
 };
 const go=()=>{
  const r=new T.WebGLRenderer({antialias:true,alpha:true,powerPreference:'high-performance'});if(!r.getContext())return;
@@ -43,7 +43,7 @@ const go=()=>{
  /* floor */
  const fadeTex=tex(256,256,(g,w)=>{const l=g.createRadialGradient(w/2,w/2,0,w/2,w/2,w/2);l.addColorStop(0,'#fff');l.addColorStop(.55,'#888');l.addColorStop(1,'#000');g.fillStyle=l;g.fillRect(0,0,w,w)});fadeTex.encoding=T.LinearEncoding;
  const floor=new T.Mesh(new T.CircleGeometry(7,64),new T.MeshStandardMaterial({color:0x1a070d,metalness:.7,roughness:.3,envMapIntensity:.6,transparent:true,alphaMap:fadeTex,depthWrite:false}));floor.rotation.x=-Math.PI/2;floor.position.y=-3.05;scene.add(floor);
- const shadow=new T.Mesh(new T.CircleGeometry(4.5,64),new T.MeshBasicMaterial({map:tex(256,256,(g,w)=>{const l=g.createRadialGradient(w/2,w/2,0,w/2,w/2,w/2);l.addColorStop(0,'rgba(0,0,0,.85)');l.addColorStop(1,'rgba(0,0,0,0)');g.fillStyle=l;g.fillRect(0,0,w,w)}),transparent:true,depthWrite:false}));shadow.rotation.x=-Math.PI/2;shadow.position.y=-3.04;scene.add(shadow);
+ const shadow=new T.Mesh(new T.CircleGeometry(4.5,64),new T.MeshBasicMaterial({map:tex(256,256,(g,w)=>{const l=g.createRadialGradient(w/2,w/2,0,w/2,w/2,w/2);l.addColorStop(0,'rgba(112,64,40,.3)');l.addColorStop(1,'rgba(112,64,40,0)');g.fillStyle=l;g.fillRect(0,0,w,w)}),transparent:true,depthWrite:false}));shadow.rotation.x=-Math.PI/2;shadow.position.y=-3.04;scene.add(shadow);
  /* rainbow glints and a star sparkle */
  const streak=tex(256,64,(g,w,h)=>{const l=g.createLinearGradient(0,0,w,0);['rgba(200,100,60,0)','rgba(200,100,60,.9)','rgba(232,149,107,.95)','rgba(248,220,198,1)','rgba(232,149,107,.95)','rgba(200,100,60,.9)','rgba(150,70,35,.8)','rgba(150,70,35,0)'].forEach((c,i,a)=>l.addColorStop(i/(a.length-1),c));g.fillStyle=l;g.fillRect(0,0,w,h);const v=g.createLinearGradient(0,0,0,h);v.addColorStop(0,'rgba(0,0,0,1)');v.addColorStop(.5,'rgba(0,0,0,0)');v.addColorStop(1,'rgba(0,0,0,1)');g.globalCompositeOperation='destination-out';g.fillStyle=v;g.fillRect(0,0,w,h)});
  const glints=[[.15,.8,1.05,.9,1.6],[-1.1,-.7,1.0,.5,1.1],[1.25,-.9,.95,.5,1.0],[.05,-1.6,1.25,.4,.9]].map(([x,y,z,s,len],i)=>{const sp=new T.Sprite(new T.SpriteMaterial({map:streak,blending:T.AdditiveBlending,transparent:true,depthWrite:false}));sp.position.set(x,y,z);sp.scale.set(len,s*.5,1);sp.material.rotation=Math.PI/2+.08;sp.userData={y,i};cluster.add(sp);return sp});

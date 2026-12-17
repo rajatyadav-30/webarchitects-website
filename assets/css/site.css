@@ -371,3 +371,6 @@ footer h2{font-size:clamp(44px,7vw,112px);font-weight:600;letter-spacing:-.045em
 /* Industries: an even grid for 10 cards */
 @media(min-width:1101px){.inds{grid-template-columns:repeat(5,minmax(0,1fr))}.ind{min-height:200px;padding:24px}}
 @media(max-width:480px){.docnav .wrap{gap:12px}.docnav .logo{letter-spacing:.18em;font-size:13px}.docnav .dn-links{gap:12px}.docnav .dn-links a{font-size:14px}}
+
+@media(max-width:560px){.ind{min-height:0;gap:8px;padding:22px 20px}.ind .go{margin-top:10px}}
+@media(max-width:560px){.hcopy p{padding-right:58px}}
