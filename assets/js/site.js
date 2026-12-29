@@ -32,7 +32,7 @@ $('#enq').addEventListener('submit',async e=>{e.preventDefault();
  const first=v('nm').split(' ')[0];
  const txt=`Hello,\n\nMy name is ${v('nm')}${v('biz')?' from '+v('biz'):''}.\nI'm interested in: ${needs.length?needs.join(', '):'not sure yet, happy to discuss'}.\nProject size: ${v('bud')}.\n\n${v('msg')||'I would like to talk about a project.'}\n\nYou can reach me at ${v('ph')}.`;
  const waUrl='https://wa.me/'+CONTACT.whatsapp+'?text='+encodeURIComponent(txt);
- const showWhatsApp=lead=>{$('#sum').textContent=txt;$('#out').classList.add('on');$('#wsend').href=waUrl;$('#cpn').textContent=lead};
+ const showWhatsApp=lead=>{$('#sum').textContent=txt;$('#out').classList.add('on');$('#wsend').href=waUrl;$('#msend').href='mailto:'+CONTACT.email+'?subject='+encodeURIComponent('Website enquiry from '+v('nm'))+'&body='+encodeURIComponent(txt);$('#cpn').textContent=lead};
  window.open(waUrl,'_blank','noopener');
  window.waTrack&&waTrack('generate_lead',{method:'enquiry_form',project_size:v('bud'),services:needs.join(', ')});
  btn.disabled=true;btn.textContent='Sending…';
@@ -40,7 +40,7 @@ $('#enq').addEventListener('submit',async e=>{e.preventDefault();
   /* bots fill the hidden field or submit instantly: skip saving for them */
   if(v('website_url')||performance.now()-loadT<2500)throw new Error('skip');
   /* save a copy by email (FormSubmit), so no enquiry is lost if WhatsApp is not sent */
-  const r=await fetch('https://formsubmit.co/ajax/'+CONTACT.email,{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({_subject:'New website enquiry: '+v('nm'),_template:'table',_captcha:'false',Name:v('nm'),Business:v('biz')||'-',Contact:v('ph'),'Project size':v('bud'),Interested_in:needs.join(', ')||'Not sure yet',Message:v('msg')||'-',Consent:$('#consent').checked?'Yes':'No',Page:location.href})});
+  const r=await fetch('https://formsubmit.co/ajax/'+CONTACT.email,{method:'POST',signal:AbortSignal.timeout?AbortSignal.timeout(8000):undefined,headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({_subject:'New website enquiry: '+v('nm'),_template:'table',_captcha:'false',Name:v('nm'),Business:v('biz')||'-',Contact:v('ph'),'Project size':v('bud'),Interested_in:needs.join(', ')||'Not sure yet',Message:v('msg')||'-',Consent:$('#consent').checked?'Yes':'No',Page:location.href})});
   const d=await r.json().catch(()=>({}));
   if(r.ok&&String(d.success)==='true'){
    okm.textContent=`Thank you, ${first}. Your enquiry is saved${d.ref?' (reference #'+d.ref+')':''}. WhatsApp has opened with your message: just tap send. We reply within one working day.`;okm.hidden=false;
@@ -48,7 +48,7 @@ $('#enq').addEventListener('submit',async e=>{e.preventDefault();
    showWhatsApp('If WhatsApp did not open, tap the button above to send your message.');$('#enq').reset();
   }else if(r.status===422||r.status===429)fail(d.error||'Please check the form and try again.');
   else throw new Error('offline');
- }catch(x){okm.textContent=`Thank you, ${first}. WhatsApp has opened with your message: just tap send to reach us. We reply within one working day.`;okm.hidden=false;showWhatsApp('If WhatsApp did not open, tap the button above, or email '+CONTACT.email+'.')}
+ }catch(x){okm.textContent=`Thank you, ${first}. WhatsApp has opened with your message: just tap send to reach us. We reply within one working day.`;okm.hidden=false;showWhatsApp('If WhatsApp did not open, use one of the buttons above to send your message.')}
  finally{btn.disabled=false;btn.textContent='Send on WhatsApp'}
 });
 $('#cp').addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('#sum').textContent);$('#cpn').textContent='Copied. Paste it into WhatsApp or an email.'}catch(e){$('#cpn').textContent='Copy was blocked here. Select the text above and copy it.'}});

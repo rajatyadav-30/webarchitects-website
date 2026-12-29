@@ -35,6 +35,7 @@
 
 - [Home](https://webarchitects.online/): services, how we grow a business, ad budget calculator, growth planner, live demos, packages and FAQ
 - [Pricing](https://webarchitects.online/pricing.html): packages and how quotes are worked out
+- [For property agents](https://webarchitects.online/real-estate.html): ads and an AI enquiry assistant for real estate agents and builders
 - [About](https://webarchitects.online/about.html): who we are and how we work
 - [Contact](https://webarchitects.online/contact.html): phone, WhatsApp, email and business details
 
@@ -45,7 +46,7 @@ Sample sites with made-up businesses, to show what we build:
 - Heritage hotel website with direct booking (no OTA commission): https://webarchitects.online/demos/hotel.html
 - Jewellery online store with live gold-rate pricing: https://webarchitects.online/demos/jewellery.html
 - Restaurant with online ordering and table booking: https://webarchitects.online/demos/restaurant.html
-- Real estate site with search, compare and site-visit booking: https://webarchitects.online/demos/realestate.html
+- Real estate site with search, compare, site-visit booking and an enquiry assistant: https://webarchitects.online/demos/realestate.html
 - Architects portfolio with live 3D building models: https://webarchitects.online/demos/architects.html
 - Hospital site with booking, patient portal and admin dashboard: https://webarchitects.online/demos/hospital.html
 - Billing software for a boutique: https://webarchitects.online/demos/billing.html
