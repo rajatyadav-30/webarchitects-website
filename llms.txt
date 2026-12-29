@@ -34,6 +34,7 @@
 ## Pages
 
 - [Home](https://webarchitects.online/): services, how we grow a business, ad budget calculator, growth planner, live demos, packages and FAQ
+- [AI and business consulting](https://webarchitects.online/consulting.html): what we review, what we develop and how a project runs
 - [Pricing](https://webarchitects.online/pricing.html): packages and how quotes are worked out
 - [For property agents](https://webarchitects.online/real-estate.html): ads and an AI enquiry assistant for real estate agents and builders
 - [About](https://webarchitects.online/about.html): who we are and how we work
