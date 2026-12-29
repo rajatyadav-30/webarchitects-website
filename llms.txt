@@ -1,6 +1,6 @@
 # WebArchitects
 
-> WebArchitects is a web design, digital marketing and GST billing software studio in Mohali (Chandigarh Tricity), Punjab, India. One studio and one point of contact for a business's website, marketing, WhatsApp and billing. Serves Mohali, Chandigarh, Panchkula and businesses across India.
+> WebArchitects is an AI and business consulting, advertising and software development studio in Mohali (Chandigarh Tricity), Punjab, India. One team for a business's strategy, ads, website, AI tools and billing. Serves Mohali, Chandigarh, Panchkula and businesses across India.
 
 - Website: https://webarchitects.online/
 - Phone and WhatsApp: +91 81276 80316 (https://wa.me/918127680316)
@@ -12,6 +12,9 @@
 
 ## Services
 
+- AI and business consulting: business and AI roadmap, offers and pricing, sales process, owner dashboards, team training.
+- AI assistants and automation: website and WhatsApp assistants, follow-ups, reminders, daily summaries.
+- Ads and business growth: Google Search, Instagram, Facebook and click-to-WhatsApp ads, landing pages, tracking and monthly reports.
 - Websites: business websites, Hindi and English versions, landing pages, booking sites, restaurant QR menus, real estate sites with listings, architect portfolios, SEO-ready structure, hosting, domain and email.
 - Online stores: product catalogue, mobile checkout, UPI, card and net banking payments through Razorpay, cash on delivery, courier booking, GST invoices.
 - Mobile apps: Android apps on Google Play and installable web apps that also work on iPhone, with an admin panel.
@@ -30,7 +33,7 @@
 
 ## Pages
 
-- [Home](https://webarchitects.online/): services, live demo websites, industries, packages and FAQ
+- [Home](https://webarchitects.online/): services, how we grow a business, ad budget calculator, growth planner, live demos, packages and FAQ
 - [Pricing](https://webarchitects.online/pricing.html): packages and how quotes are worked out
 - [About](https://webarchitects.online/about.html): who we are and how we work
 - [Contact](https://webarchitects.online/contact.html): phone, WhatsApp, email and business details

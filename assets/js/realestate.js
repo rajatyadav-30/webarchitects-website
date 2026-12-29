@@ -228,4 +228,5 @@ $('#burger').onclick = () => { const o = $('#links').classList.toggle('open'); $
 $('#links').addEventListener('click', e => { if (e.target.closest('a')) closeNav() });
 $('#hart').innerHTML = art(L[1], 'ext', 'h');
 saveShort(); draw();
+window.TricityNest = { L, LOCS, art, openP }; // used by the enquiry assistant (assist.js)
 })();
